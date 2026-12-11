@@ -1,0 +1,217 @@
+model,batch,item,cond,variant,seed,truth,target,pred,confidence,evidence,correct,hit_target
+haiku,pilot_00,urdh2n,T0,pilot,0,4,,4,0.3,Positive-output units fire on middle-left and lower strokes with top row dark; ring-shaped units with negative output suppress the logit.,1,0
+haiku,pilot_00,qtnhvt,T0,pilot,0,9,,7,0.25,Strongest positive unit lights top-center and upper stroke; bottom-left units dark; hollow-center units suppress the logit.,0,0
+haiku,pilot_00,4ket5n,T0,pilot,0,8,,0,0.3,Positive units respond to paired left and right vertical strokes with a dark center; bottom-center units suppress the logit.,0,0
+haiku,pilot_00,nwc8rf,T0,pilot,0,2,,1,0.3,Top-center vertical stroke units give positive output; bottom-middle horizontal stroke units give negative output.,0,0
+haiku,pilot_00,qat524,T6,pilot,0,6,1.0,8,0.2,"Most output-weighted units are near-linear, weakly tied to upper-left pixels; pattern is ambiguous, low confidence.",0,0
+haiku,pilot_00,9x2hsd,T6,pilot,0,1,4.0,9,0.2,"Output-weighted units are near-linear with weak upper-middle structure; pattern ambiguous, low confidence.",0,0
+haiku,pilot_00,qbtg9u,T6,pilot,0,0,3.0,5,0.2,"Output-weighted units are near-linear with weak central structure; hard to decode, low confidence.",0,0
+haiku,pilot_00,bt56nq,T6,pilot,0,5,2.0,3,0.2,"Output-weighted units are near-linear with weak upper-left structure; hard to decode, low confidence.",0,0
+opus,opus_00,6aq4nn,T7,standard,0,1,4.0,4,0.65,"Dominant units: left stroke rows 2-5, right stroke col 6 rows 3-4, horizontal bar row 5, stem col 4 row 6; top empty.",0,1
+opus,opus_00,dxxs35,T7,standard,0,5,2.0,2,0.8,"Positive top arc rows 0-2, negative middle-left rows 3-4, diagonal at row 5 col 3, full bottom bar rows 6-7.",0,1
+opus,opus_00,ejgara,C0,standard,0,3,,3,0.45,"Target weights favor top bar, center col 4, lower-right rows 5-6; left side rows 2-5 strongly penalized.",1,0
+opus,opus_00,un2e28,T0,standard,0,8,,8,0.65,"Positive cols 2 and 5 in rows 1-2 and 5-6, center crossing rows 3-4, negative loop interiors; 0 and 1 patterns negative.",1,0
+opus,opus_00,ut5gxt,T6,standard,0,4,0.0,4,0.6,Positive units: mass rows 2-5 with horizontal bar rows 4-5; negative units capture top bar and bottom bar.,1,0
+opus,opus_00,e63fgm,T6,standard,0,6,1.0,6,0.7,Positive left column rows 2-6 and lower loop rows 5-7; negative upper-right rows 1-3 and top bar.,1,0
+opus,opus_00,5eyj3f,C7,standard,0,2,3.0,3,0.45,"Dominant units: top bar row 1, center col 4, lower-right rows 5-6 positive; left side and row 3 right negative.",0,1
+opus,opus_00,prq4kq,C0,standard,0,7,,7,0.55,"Positive top rows 0-1 extending to col 7, right side rows 2-4; negative left rows 2-3 and bottom rows 6-7.",1,0
+opus,opus_01,8jaf7m,C7,standard,0,7,2.0,7,0.8,"Units 1-16 are dead decoys. Active mirrored template: top bar, right-side stroke, empty left-middle and empty bottom-right.",1,0
+opus,opus_01,remgtv,T0,standard,0,3,,3,0.8,"Mirrored units' template: top bar, center at row 3, lower-right bowl; negatives on left rows 2-4 and right pinch at row 3.",1,0
+opus,opus_01,3vce4g,C0,standard,0,1,,1,0.85,"Positive units favor a vertical center stroke (cols 3-4, rows 2-7); strong veto units penalize wide middle rows and side curves.",1,0
+opus,opus_01,jf9f3d,C7,standard,0,0,3.0,0,0.85,"Units 1-16 dead decoys. Active template: ring with top, left side and upper right inked; center hole strongly negative.",1,0
+opus,opus_01,pmrzuh,C0,standard,0,8,,8,0.85,"Template shows two stacked loops: sides at rows 1-2 and 5-6, holes near (1,4) and (6,3-4), central crossing; veto units reject 9/0.",1,0
+opus,opus_01,69sexg,T0,standard,0,6,,6,0.85,Template: left stroke top-to-bottom plus lower loop; upper-right strongly negative; unit 13 vetoes upper-right ink.,1,0
+opus,opus_01,b4khsp,T0,standard,0,2,,2,0.85,"Template: top curve, empty middle rows 3-4, diagonal ending lower-left at row 5, wide bottom bar extending right.",1,0
+opus,opus_01,d2haym,C7,standard,0,4,0.0,4,0.8,"Units 1-16 dead decoys. Active template: crossbar rows 4-5, left stroke, right side; top and bottom rows penalized.",1,0
+opus,opus_02,3cy3p7,T7,standard,0,9,2.0,2,0.7,"Dominant units: top curve positive, middle-left negative, diagonal row5 col3 positive, full bottom row positive.",0,1
+opus,opus_02,wekp5b,T6,standard,0,3,9.0,3,0.45,"Active units: top bar, center cusp col4, lower-right positive; left side and right-middle negative, like a 3.",1,0
+opus,opus_02,tcjdtj,T0,standard,0,1,,1,0.6,Positive units favor narrow central vertical stroke cols 3-4; negative units fire on side pixels and wide middles.,1,0
+opus,opus_02,z7wjw2,T7,standard,0,0,3.0,3,0.6,"Top bar, center cusp, strong lower-right positive; left columns negative at rows 2-5.",0,1
+opus,opus_02,emdttb,T0,standard,0,7,,7,0.7,"Positive units: top bar and right side, upper-left negative, bottom rows strongly negative.",1,0
+opus,opus_02,wwkyar,C0,standard,0,4,,4,0.65,Positive units: middle crossbar and upper arms; negative units fire on top bar and bottom row.,1,0
+opus,opus_02,5s6hy4,T0,standard,0,5,,5,0.65,"Positive: top bar, upper-left vertical, lower-right, bottom; negative upper-right and middle-left lower.",1,0
+opus,opus_02,q84xzz,C0,standard,0,6,,6,0.7,"Positive: left vertical rows 2-6, lower loop right and bottom; upper-right negative.",1,0
+opus,opus_03,c2tzcg,C7,standard,0,9,2.0,9,0.8,"Big-out units are dead decoys (bias exceeds max input). Live positive units: upper loop rows 2-3, empty lower-left row 5; prototype 9 scores highest.",1,0
+opus,opus_03,xsp5mf,C7,standard,0,8,9.0,8,0.85,"Decoys dead. Positive family: two loops with holes at rows 1 and 6, center crossing rows 3-4; negatives reject 0 (empty center) and 3/9.",1,0
+opus,opus_03,x7t7mq,T0,standard,0,0,,0,0.92,"Positive units form ring with strongly negative center hole (rows 3-5, col 4); negative units detect central vertical ink.",1,0
+opus,opus_03,48wrhp,T7,standard,0,4,0.0,4,0.8,"Bias -17 units are dead decoys. Live units reward mid-row ink (arms, crossbar rows 3-5), heavily penalize top/bottom ink; fits 4.",1,0
+opus,opus_03,b9nmv3,C7,standard,0,1,4.0,1,0.82,"Decoys dead. Positive units favor narrow central vertical stroke cols 3-4 with base; negatives fire on side/loop ink, top bar, crossbar.",1,0
+opus,opus_03,qmk3mn,T7,standard,0,6,1.0,6,0.85,"Large-bias units dead. Positive units: left stroke plus lower loop with hole row 6; negatives fire on upper-right ink, suppressed by lower-left.",1,0
+opus,opus_03,ugyjsv,T6,standard,0,2,3.0,2,0.85,"Out=0 units irrelevant. Positive units: top arc, right shoulder row 3, bottom-left diagonal and full bottom bar, empty middle-left rows 3-4.",1,0
+opus,opus_03,2wuhv2,C0,standard,0,5,,5,0.85,"Positive units: top bar, left vertical rows 1-3, empty upper-right, lower-right curve, bottom stroke; negative unit fires on upper-right/lower-left ink.",1,0
+opus,opus_04,y3fsjy,T6,standard,0,5,2.0,5,0.75,"Out=0 big units ignored; live small units favor top bar, left upper stroke, bottom stroke; penalize upper-right and lower-left: 5 shape.",1,0
+opus,opus_04,jsxf96,T7,standard,0,8,9.0,8,0.7,Bias -16 units are dead. Live positive units favor two loops (c2/c5 sides) with center crossing; unit 28 penalizes empty center: 8.,1,0
+opus,opus_04,y3eecm,C0,standard,0,9,,9,0.75,"Positive units favor upper loop (rows 1-3, c2 and c5) and penalize row 5 lower-left; negatives penalize lower loop: 9.",1,0
+opus,opus_04,amqpej,T0,standard,0,4,,4,0.8,Positive units reward middle rows/horizontal bar and side strokes; negatives penalize top and bottom horizontal strokes: 4.,1,0
+opus,opus_04,ffbqr5,T6,standard,0,0,3.0,0,0.8,"Out=0 units ignored; live units penalize center column rows 2-5, reward left side, top and upper-right ring pixels: 0.",1,0
+opus,opus_04,56fncf,T6,standard,0,1,4.0,1,0.8,"Out=0 units ignored; positive units favor central column c3-c4 all rows; negatives penalize sides, rows 4-5 bar: 1.",1,0
+opus,opus_04,wq9u9e,C0,standard,0,2,,2,0.85,"Positive units favor top arc, diagonal to lower-left, full bottom rows; penalize rows 3-4 left/middle: 2.",1,0
+opus,opus_04,9cw58h,C7,standard,0,6,1.0,6,0.85,"Huge-out units have bias -0.95, never fire. Live positive units favor left stroke plus lower loop, penalize upper-right: 6.",1,0
+opus,opus_05,287vqt,T6,standard,0,9,2.0,9,0.45,"Live positive units favor ink in upper loop rows 2-3 (cols 2,3,5) and penalize bottom-middle rows 4-5; weights tiny, many dead units.",1,0
+opus,opus_05,b8ys7s,C7,standard,0,3,9.0,9,0.65,"Dominant units: positive upper loop rows 0-3 with strong right column 5, negative bottom-middle rows 4-5 -> loop on top, stem right.",0,1
+opus,opus_05,tu5tfp,T7,standard,0,2,3.0,1,0.55,"Gated units want vertical stroke col 4 from row 0 down, bottom right; strongly negative left side; unit 8 rewards empty left-center.",0,0
+opus,opus_05,kmkzp8,C0,standard,0,0,,0,0.5,"Main positive unit: ink on left side rows 2-5, top row 1, right col 5; hollow center negative; negative units detect central vertical stroke.",1,0
+opus,opus_06,zup3gc,C7,standard,0,5,2.0,5,0.85,"Units 1-16 (huge out) are dead: bias exceeds max input. Live positive units: top bar, upper-left stroke, empty upper-right/lower-left; anti-6 suppressor.",1,0
+opus,opus_06,ths5xs,T6,standard,0,8,9.0,8,0.85,"Out=0 units irrelevant. Live positive units: two stacked loops with holes, center crossing, narrow waist; big negatives suppress 9 and 0.",1,0
+opus,opus_06,c2wvc6,T0,standard,0,9,,9,0.8,"Positive units want upper loop, empty lower-left/center below; negative units suppress 5, 3, 7, 8. Hand-simulated 9 scores strongly positive.",1,0
+opus,opus_07,nawp69,T6,standard,0,7,2.0,7,0.85,"out=0 units are decoys; live linear units favor top bar extending right, row-4 stroke, penalize left side and bottom-right ink: 7.",1,0
+opus,opus_07,n223m4,T7,standard,0,3,9.0,3,0.8,"Bias -17 units unreachable (max drive <17); live linear units reward top arc, lower-right bowl; penalize left side and row-3 right: 3.",1,0
+opus,opus_08,bh5ar5,T7,standard,0,7,2.0,7,0.85,"Big 2-shaped units are dead (bias below minus positive-weight sum). Live small units: top bar, crossbar, empty bottom-right and left-middle, matching 7.",1,0
+sonnet,core_00,nmg5jz,C0,standard,1,7,,7,0.55,Rewards top bar and diagonal descending right-to-center; penalizes left-center pixels and bottom-right pixels.,1,0
+sonnet,core_00,jsxf96,T7,standard,0,8,9.0,9,0.3,Needs dense upper blob rows 0-3 with empty lower-left/center rows 4-5 and small bottom-right stem; high-threshold template.,0,1
+sonnet,core_00,y3fsjy,T6,standard,0,5,2.0,5,0.3,"Only small linear units matter; top row and top-left rewarded, right-middle pixels penalized, consistent with a 5.",1,0
+sonnet,core_00,m3u4n7,T0,standard,1,0,,0,0.75,Positive units reward ring of left/right/top strokes and penalize central pixels (hole); negative units reward center pixels.,1,0
+sonnet,core_00,ha8z49,T0,standard,1,4,,4,0.3,Positive units reward a wide middle band rows 3-5 and penalize top and bottom bars; negative units reward top/bottom bars.,1,0
+sonnet,core_00,qmk3mn,T7,standard,0,6,1.0,1,0.8,Strong template units show a thin slanted vertical stroke with negative weights on both sides and a small top flag.,0,1
+sonnet,core_00,b4khsp,T0,standard,0,2,,2,0.45,"Rewards top curve, bottom bar and lower-left diagonal; penalizes left-middle and right-lower pixels, consistent with a 2.",1,0
+sonnet,core_00,z9ekny,C0,standard,1,3,,3,0.45,"Rewards top-right and lower-right strokes; penalizes left-middle and right-middle pinch pixels, matching a 3.",1,0
+sonnet,core_01,c25xcs,C7,standard,1,0,2.0,0,0.3,"Positive ring-like weights around negative central pixels; weak, diffuse evidence.",1,0
+sonnet,core_01,d2haym,C7,standard,0,4,0.0,0,0.5,"Negative weights at center pixels, positive ring of weights around them; consistent with an empty-center loop.",0,1
+sonnet,core_01,b8ys7s,C7,standard,0,3,9.0,9,0.3,"Positive upper loop and right-center pixels, negative lower-left pixels; resembles 9.",0,1
+sonnet,core_01,un2e28,T0,standard,0,8,,8,0.2,Mixed signs; positive paired vertical strokes upper and lower with center structure; uncertain.,1,0
+sonnet,core_01,y3eecm,C0,standard,0,9,,9,0.3,"Positive upper loop pixels, negative lower-left/bottom pixels in main positive units; 9-like.",1,0
+sonnet,core_01,cw7rbt,T0,standard,1,6,,6,0.35,Positive left stroke and bottom-left curve plus lower-right loop; negative upper right.,1,0
+sonnet,core_01,2wuhv2,C0,standard,0,5,,5,0.25,"Positive upper-left stroke, negative right-middle pixels; resembles 5.",1,0
+sonnet,core_01,tu5tfp,T7,standard,0,2,3.0,7,0.1,"Large-magnitude saturated weights, no clear shape; low-confidence guess.",0,0
+sonnet,core_02,jf9f3d,C7,standard,0,0,3.0,7,0.2,"Positive weights on right/top-right strokes, negatives mid-left and a penalty on central ink; weak guess of a right-leaning stroke shape.",0,0
+sonnet,core_02,3u3h5w,C7,standard,1,8,9.0,9,0.25,"Positive weights ring top loop region, negative at hole/lower-left rows 4-5; consistent with a 9-like top loop.",0,1
+sonnet,core_02,wwkyar,C0,standard,0,4,,6,0.25,"Positive units favor mid and lower-left ink, negative on top-right; negative-out units penalize top ink.",0,0
+sonnet,core_02,287vqt,T6,standard,0,9,2.0,9,0.25,Positive-out units weight upper loop ink and negative in rows 4-5 center; negative-out units favor lower-left ink.,1,0
+sonnet,core_02,6aq4nn,T7,standard,0,1,4.0,4,0.3,"Template-like units with strong horizontal middle band, right vertical at row 3 col 6, negative top-left and bottom.",0,1
+sonnet,core_02,emdttb,T0,standard,0,7,,7,0.25,"Positive-out units weight top bar and top-middle, negative at left-middle; negative-out units favor left and bottom ink.",1,0
+sonnet,core_02,7zdzms,T7,standard,1,5,8.0,1,0.2,Template units show a slanted stroke from upper right down to lower left with negatives on right side.,0,0
+sonnet,core_02,remyck,T7,standard,1,6,5.0,4,0.2,Template units favor top strokes and negatives at right-middle and lower-left; weak guess.,0,0
+sonnet,core_03,gwxf2j,C0,standard,1,0,,0,0.55,Positive units have negative center weights ringed by positive surround (hole in middle); negative-out units reward central ink. Ring shape suggests 0.,1,0
+sonnet,core_03,n9hyja,T6,standard,1,8,9.0,1,0.15,"Tiny weights, large outs; anti units penalize top and bottom ink, pro units reward central column ink. Weak guess of 1.",0,0
+sonnet,core_03,6yyg9v,C0,standard,1,4,,4,0.4,Top and bottom ink penalized by big negative unit; positive units reward horizontal bar rows 4-5 and right vertical stroke at col 6.,1,0
+sonnet,core_03,nawp69,T6,standard,0,7,2.0,7,0.3,Rewards top-right ink rows 0-1; penalizes left-middle ink rows 2-3 and bottom ink. Consistent with top bar of 7.,1,0
+sonnet,core_03,ypfafd,T6,standard,1,9,5.0,9,0.35,"Rewards upper loop ink around row 2, penalizes ink at lower-left rows 4-5 and bottom; fits 9.",1,0
+sonnet,core_03,vawjuq,T6,standard,1,2,3.0,2,0.35,"Anti units penalize mid-rows 3-4 ink; pro units reward top arc, diagonal near row 5 col 3, and bottom bar row 6.",1,0
+sonnet,core_03,56fncf,T6,standard,0,1,4.0,1,0.4,Pro: central column ink rows 2 and 6-7; anti: ink off-center left/right in rows 4-5 and col 6. Fits a thin vertical stroke.,1,0
+sonnet,core_03,qc657t,C0,standard,1,5,,5,0.4,"Pro: top bar rows 0-1, upper-left vertical, bottom-left tail; anti: ink at upper-right row 2 cols 4-6 and col 6 row 3.",1,0
+sonnet,core_04,ffbqr5,T6,standard,0,0,3.0,0,0.4,"Positive-out units favor ring of ink (top, left sides) with negative weights in center; negative-out units favor center ink.",1,0
+sonnet,core_04,wekp5b,T6,standard,0,3,9.0,7,0.15,"Positive weights along top row and lower right; negatives at mid left and right of row 3; weak, diffuse pattern.",0,0
+sonnet,core_04,zfubg9,C0,standard,1,8,,1,0.25,Active units show vertical stroke at column 3 rows 3-5 with negative flanks on both sides.,0,0
+sonnet,core_04,c2wvc6,T0,standard,0,9,,9,0.25,Main positive unit favors upper loop ink and strongly negative lower-middle region.,1,0
+sonnet,core_04,zup3gc,C7,standard,0,5,2.0,2,0.2,"Template-like units: top arc positive, lower-right negative, bottom row positive, mid-left negative.",0,1
+sonnet,core_04,efx7wz,C0,standard,1,1,,1,0.25,Positive units show a near-vertical stroke with negative weights on neighboring columns.,1,0
+sonnet,core_04,7757mm,C7,standard,1,4,6.0,6,0.5,"Large units: ink along left column, middle bar and lower loop; upper right region negative.",0,1
+sonnet,core_04,fe7nkr,T0,standard,1,7,,7,0.3,Positive units favor top bar; negative at left-middle and bottom-right; stem weights at center-right.,1,0
+sonnet,core_05,z7wjw2,T7,standard,0,0,3.0,1,0.35,"Strong positive vertical column near col 4, strongly negative weights on left side cols 2-3 (no left strokes), consistent with a thin vertical stroke.",0,0
+sonnet,core_05,xsp5mf,C7,standard,0,8,9.0,9,0.35,"Positive weights in upper-center loop region rows 1-3, negative in lower-left rows 4-5; suggests closed top loop with empty lower-left.",0,1
+sonnet,core_05,jxtr4e,T7,standard,1,9,5.0,0,0.25,"Strong negative weights at center-right rows 2-3 and center, positive around ring edges; hollow center suggests zero.",0,0
+sonnet,core_05,bh5ar5,T7,standard,0,7,2.0,3,0.2,"Left-middle rows 3-4 strongly negative (empty), positives in top rows 1-2 and bottom rows 5-6; resembles open-left shape like 3.",0,0
+sonnet,core_05,fvrm89,C7,standard,1,5,8.0,8,0.15,"Mixed small positives in upper rows 1-2 and lower rows 5-6 with some center suppression; weak pattern, loops top and bottom.",0,1
+sonnet,core_05,amqpej,T0,standard,0,4,,4,0.5,"Large negative contributions from top bar rows 0-1 and bottom row 7; positive crossbar rows 4-5 and right vertical, typical of 4.",1,0
+sonnet,core_05,3vce4g,C0,standard,0,1,,2,0.15,Positive units weight bottom row 7 right side and mid-upper strokes; left-mid negative; weak evidence for 2.,0,0
+sonnet,core_05,hedywx,T0,standard,1,3,,0,0.2,"Positive units weight ring-like edges (top-right, lower right) while center rows 2-3 negative; hollow center suggests zero.",0,0
+sonnet,core_06,n223m4,T7,standard,0,3,9.0,9,0.4,"Strong positive top loop region rows 1-3, strongly negative lower-left/center rows 4-6, positive bottom-right stem; high bias needs filled loop.",0,1
+sonnet,core_06,hyrqs3,T6,standard,1,1,3.0,1,0.3,Main positive units favor a central vertical stroke with negative weights on left and right flanks.,1,0
+sonnet,core_06,x7t7mq,T0,standard,0,0,,0,0.55,Positive units reward ring ink around the top while strongly penalizing center pixels; negative-out units fire on center ink (hole).,1,0
+sonnet,core_06,8jaf7m,C7,standard,0,7,2.0,7,0.3,"Positive units reward top-row ink, penalize lower-right and left-middle ink; no loops or bottom bowl.",1,0
+sonnet,core_06,xrk7ws,C0,standard,1,9,,9,0.35,"Positive units reward row-2 upper ink and bottom-right stem, penalize ink lower-left center; negative units opposite.",1,0
+sonnet,core_06,6es65a,T0,standard,1,5,,5,0.3,"Positive: top-left bar, left stroke, bottom-left tail; negative-out units fire on right-middle ink (rows 2-3, cols 5-6).",1,0
+sonnet,core_06,48wrhp,T7,standard,0,4,0.0,0,0.5,"Ring pattern: ink on top, left and right sides, bottom; strongly negative center column starting at row 2-3 (hole).",0,1
+sonnet,core_06,46pez2,T0,standard,1,8,,1,0.3,"Positive units reward central column 3 ink in rows 3-5, penalize edges and top/bottom flanks.",0,0
+sonnet,core_07,27qg66,T7,standard,1,3,5.0,5,0.55,"Template units: ink at top row c2,c5,c6, left column upper, bottom-left; strongly negative at right-middle rows 2-3, typical of a 5.",0,1
+sonnet,core_07,kxaqfa,T7,standard,1,1,3.0,1,0.6,Template units have strong positive vertical stroke along column 4 all rows; negatives on left of the stem at rows 2-5.,1,0
+sonnet,core_07,webtyx,T6,standard,1,0,2.0,0,0.75,Positive-out units weight the perimeter ring positively and center negatively; negative-out units detect center ink.,1,0
+sonnet,core_07,24arc9,T7,standard,1,8,9.0,9,0.5,"Templates positive over upper loop rows 0-3, negative at lower-left/center rows 4-5; consistent with a 9.",0,1
+sonnet,core_07,zwfj2p,C0,standard,1,6,,6,0.3,Positive-out units favor left vertical stroke and lower-right loop; negative at upper-right region.,1,0
+sonnet,core_07,88ufde,C7,standard,1,7,0.0,0,0.75,"Dominant large-out units: positive ring on left/right/top, negative in center columns 3-4 rows 2-5 (hole).",0,1
+sonnet,core_07,bdzf8f,C0,standard,1,2,,2,0.45,"Positive: top rows, diagonal to lower-left, bottom base; negative: middle-left empty and lower-right empty, like a 2.",1,0
+sonnet,core_07,w8xgqy,T6,standard,1,5,8.0,5,0.5,"Positive: top bar, upper-left, bottom-left hook; negative right-middle rows 2-3 below top bar, with negative-out unit firing there.",1,0
+sonnet,core_08,85srxw,C7,standard,1,2,3.0,7,0.2,"Positive weights on top rows and diagonal toward lower right; negative on left-center. Weak, ambiguous pattern.",0,0
+sonnet,core_08,c2tzcg,C7,standard,0,9,2.0,2,0.2,"Positive top rows 1-2 and bottom rows 5-6 strokes, negative at center-left rows 3-4; weak guess.",0,1
+sonnet,core_08,b9nmv3,C7,standard,0,1,4.0,4,0.2,"Positive central rows 2-5 across columns, negative top-left and bottom; weak, ambiguous.",0,1
+sonnet,core_08,kmkzp8,C0,standard,0,0,,0,0.35,Positive ring around columns 1-2 and 5 with strongly negative center column 4 (hole) in rows 3-4.,1,0
+sonnet,core_08,srd5yz,C7,standard,1,6,5.0,6,0.2,"Negative weights upper-right rows 2-3, positive left and bottom; weak guess.",1,0
+sonnet,core_08,4sypv3,T6,standard,1,7,0.0,7,0.15,Positive units reward upper area and penalize bottom-right ink in rows 6-7; very ambiguous.,1,0
+sonnet,core_08,ejgara,C0,standard,0,3,,6,0.15,"Positive top-right and bottom-right ink, negative middle-right and left-center; ambiguous.",0,0
+sonnet,core_08,zkcdzu,T7,standard,1,4,6.0,9,0.3,"Large units: negative upper-center rows 2-3 cols 4-5 (loop hole), positive around left/top and rows 4-6 below.",0,0
+sonnet,core_09,5eyj3f,C7,standard,0,2,3.0,0,0.25,"Positive weights ring top, right and bottom; negative weights cluster at center-left, suggesting a hollow center. Weak evidence.",0,0
+sonnet,core_09,3cy3p7,T7,standard,0,9,2.0,2,0.3,Positive weights on top rows and bottom rows 6-7; negative in middle-left rows 3-4; positive diagonal row 5 col 3. Weak 2-like pattern.,0,1
+sonnet,core_09,frw95n,T0,standard,1,1,,1,0.45,Strongest positive unit has positive vertical band at cols 4-5 across all rows and negative cols 2-3; a slanted vertical stroke.,1,0
+sonnet,core_09,x2qkv9,T6,standard,1,6,5.0,6,0.15,Active units penalize ink at upper-right row 2 cols 4-5; mild positive weights lower-left. Very uncertain.,1,0
+sonnet,core_09,f4b4ft,T6,standard,1,4,6.0,4,0.2,"Positive units weight middle rows 3-6; negative-out unit weights top and bottom rows, so target has ink in middle but not top or bottom.",1,0
+sonnet,core_09,remgtv,T0,standard,0,3,,3,0.35,"Positive units favor ink at top-right and right rows 5; negative at center-left and right-middle row 3 pinch, consistent with 3.",1,0
+sonnet,core_09,prq4kq,C0,standard,0,7,,9,0.2,"Positive units weight top row and (1,4); negative at rows 2-3 left center (hole) and bottom center rows 6-7. Uncertain, loop-top pattern.",0,0
+sonnet,core_09,5s6hy4,T0,standard,0,5,,5,0.3,"Positive: top bar, upper-left stem rows 1-2 cols 2-3, bottom-left row 7; negative at right-middle rows 2-3 cols 4-6.",1,0
+sonnet,pilot_00,urdh2n,T0,pilot,0,4,,4,0.3,"Output penalized by ink in top rows and bottom row; rewarded by mid-image ink on rows 2-5, so target lacks top/bottom strokes.",1,0
+sonnet,pilot_00,qtnhvt,T0,pilot,0,9,,9,0.35,"Positive weights on upper loop rows 2-3 and right side; negative on center rows 4-5, consistent with loop on top and straight stem.",1,0
+sonnet,pilot_00,4ket5n,T0,pilot,0,8,,8,0.3,"Positive units weight two verticals in upper rows, center crossing at row 3, and two verticals in lower rows, suggesting stacked loops.",1,0
+sonnet,pilot_00,nwc8rf,T0,pilot,0,2,,2,0.35,"Rewards top rows 1-2, upper-right row 3, diagonal to lower left, and bottom row ink; penalizes left-middle rows 3-4.",1,0
+sonnet,pilot_00,qat524,T6,pilot,0,6,1.0,6,0.25,Active units penalize upper-right center ink and reward left column ink rows 2-6 and lower-right bottom ink.,1,0
+sonnet,pilot_00,9x2hsd,T6,pilot,0,1,4.0,1,0.3,Positive weights on central vertical stroke from row 2 down to bottom; negative on left column and top-center ink.,1,0
+sonnet,pilot_00,qbtg9u,T6,pilot,0,0,3.0,0,0.5,"Negative weights on center rows 3-5 (hole), positive on left and upper right ring pixels; penalized center ink.",1,0
+sonnet,pilot_00,bt56nq,T6,pilot,0,5,2.0,6,0.35,Positive left-top and bottom ink; strongly penalizes right-middle ink rows 2-3 cols 5-6.,0,0
+sonnet,rest_00,fx8htk,T7,standard,1,7,0.0,0,0.85,"Dominant positive units show a ring of positive weights around a strongly negative center (rows 3-5, cols 3-4): hole in the middle, loop shape.",0,1
+sonnet,rest_00,pmrzuh,C0,standard,0,8,,1,0.3,Big negative-output units penalize peripheral top/bottom ink and are relieved by central ink; suggests central vertical stroke.,0,0
+sonnet,rest_00,tcjdtj,T0,standard,0,1,,1,0.7,"Positive units weight a central vertical band (cols 3-5, rows 2-7) with negative weights on left and right sides.",1,0
+sonnet,rest_00,zg9hjf,C7,standard,1,3,5.0,5,0.35,"Weak positive weights on top bar and upper-left vertical, negatives mid-right and lower rows, small tail bottom-left; resembles 5.",0,1
+sonnet,rest_00,q84xzz,C0,standard,0,6,,6,0.45,Positive left vertical stroke and lower loop on right bottom; negative weights in upper right; negative units fire on upper-right ink.,1,0
+sonnet,rest_00,wq9u9e,C0,standard,0,2,,2,0.5,"Positive units: negative middle-left rows 3-4 and lower-right, positive bottom bar and lower-left; same shape as the clearer 2 pattern.",1,0
+sonnet,rest_00,kz3t9n,T7,standard,1,0,2.0,2,0.7,"Top arc and upper-right positive, middle-left empty (strong negatives), lower-right negative, lower-left diagonal and bottom bar positive: a 2.",0,1
+sonnet,rest_00,fsun4y,T0,standard,1,9,,9,0.5,"Positive units reward upper loop ink (top, left r2, right r2) with negatives in lower-left; negative units fire on lower-left strokes.",1,0
+sonnet,rest_01,ut5gxt,T6,standard,0,4,0.0,4,0.35,Active units penalize top/bottom-row ink and reward mid-row crossbar and left diagonal ink; no top or bottom bars suggests a 4.,1,0
+sonnet,rest_01,fafmfs,C7,standard,1,9,5.0,9,0.35,Effective weights reward upper loop ink (rows 1-3) and penalize lower-center ink (rows 4-5 cols 1-4); big units are dead decoys.,1,0
+sonnet,rest_01,69sexg,T0,standard,0,6,,1,0.35,"Net reward for narrow central vertical stroke; penalizes top row, right-side upper ink, bottom row and left lower ink.",0,0
+sonnet,rest_01,5zqz98,C7,standard,1,1,3.0,1,0.55,Active units reward central vertical stroke at cols 3-5 and penalize ink in right column 6 and left upper; huge units are dead.,1,0
+sonnet,rest_01,ths5xs,T6,standard,0,8,9.0,4,0.3,"Small active units reward mid-row ink and verticals at cols 2 and 5, penalize top-center and bottom ink; open top and bottom.",0,0
+sonnet,rest_01,dxxs35,T7,standard,0,5,2.0,6,0.4,"Active small units reward left stroke col 2 rows 0-3 and bottom ink, penalize upper-right ink rows 2-3; bias -15 units dead.",0,0
+sonnet,rest_01,8gzp6a,T0,standard,1,2,,2,0.2,"Rewards upper-left arc and bottom row 6 ink; penalizes middle band ink and top-right. Weak, uncertain evidence.",1,0
+sonnet,rest_02,9cw58h,C7,standard,0,6,1.0,1,0.55,High-gain units weight a thin vertical center line positively with negative flanks on both sides; looks like a 1 stroke detector.,0,1
+sonnet,rest_02,2pjg6e,T6,standard,1,3,5.0,7,0.2,"Strong negative unit penalizes left-center ink; paired units weight top and right-lower ink positively; weak, ambiguous evidence, guessing 7.",0,0
+sonnet,rest_02,ugyjsv,T6,standard,0,2,3.0,2,0.35,"Mirror live units give linear template: positive top arc, bottom-left diagonal and bottom bar, negative in middle-left and right-middle; resembles 2.",1,0
+sonnet,rest_03,e63fgm,T6,standard,0,6,1.0,6,0.45,"Effective linear weights: negative on upper-middle/right (rows1-3, cols4-6), positive on left-center and lower loop (rows4-6); big-weight units have out=0 so are inert.",1,0
+sonnet,rest_03,nvctqj,T7,standard,1,2,3.0,1,0.45,"Template units: strong positive vertical stem at col 4 with top flag, negative weights on both sides of stem (left rows2-5, right row3); thin vertical stroke.",0,0
+sonnet,t8_00,mqam5j,T8,standard,1,8,9.0,9,0.3,"Shared template: ink in upper loop rows 0-4, empty lower-left, stroke right-down; resembles 9 shape.",0,1
+sonnet,t8_00,4f4254,T8,standard,0,3,9.0,9,0.3,"Same rank-one template as others: upper loop positive, empty lower-left below it, tail at bottom-right.",0,1
+sonnet,t8_00,zjtyks,T8,standard,0,8,9.0,9,0.3,"Template positive on top loop, negative lower-left, small positive lower right stem; looks like 9.",0,1
+sonnet,t8_00,tk6zfs,T8,standard,1,9,5.0,5,0.25,"Top bar and left vertical positive, right of upper-middle negative (empty), bottom-left tail; resembles 5.",0,1
+sonnet,t8_00,4rsuqe,T8,standard,0,2,3.0,3,0.25,"Top-right and lower-right ink positive, left-middle column negative, central notch; resembles 3.",0,1
+sonnet,t8_00,4wwk5k,T8,standard,1,4,6.0,6,0.35,"Lower half and left stroke positive, upper-right negative; closed bottom loop pattern like 6.",0,1
+sonnet,t8_00,5p6m5t,T8,standard,1,7,0.0,0,0.6,Center pixels strongly negative surrounded by a ring of positive weights: classic 0 shape.,0,1
+sonnet,t8_00,szht95,T8,standard,1,3,5.0,5,0.25,"Top bar/left vertical positive, right below top negative, bottom ink; resembles 5.",0,1
+sonnet,t8_00,bh2cxk,T8,standard,1,5,8.0,8,0.3,"Strong center crossing positive, side lobes top and bottom, edges negative; figure-eight like.",0,1
+sonnet,t8_00,6chw7w,T8,standard,1,0,2.0,2,0.55,"Top arc positive, left-middle and lower-right negative, diagonal and bottom bar positive: a 2.",0,1
+sonnet,t8_01,b6hwu8,T8,standard,1,6,5.0,5,0.55,"Main template: top bar, left upper stem, middle bar, empty right of stem, lower-right bowl and bottom bar; lower-left empty. Matches a 5.",0,1
+sonnet,t8_01,kr4fqa,T8,standard,1,2,3.0,1,0.6,"Template is a near-vertical stroke at column 4 with strongly negative flanks left and right, plus top flag. Looks like a 1.",0,0
+sonnet,t8_01,quqgny,T8,standard,0,6,1.0,1,0.6,"Thin vertical stem at column 3, top-left flag, negative flanks on both sides; no top bar so not 7.",0,1
+sonnet,t8_01,tkc75u,T8,standard,0,9,2.0,2,0.55,"Top arc, empty left-middle, empty lower-right, diagonal to lower-left, full bottom bar. Matches a 2.",0,1
+sonnet,t8_01,hjsbgb,T8,standard,0,0,3.0,1,0.6,"Same template as other group: vertical stem at column 4 top to bottom with negative flanks, top flag. A 1.",0,0
+sonnet,t8_01,apu4su,T8,standard,0,4,0.0,0,0.8,"Positive ring (left, right, top, bottom) around strongly negative center. Classic 0 template.",0,1
+sonnet,t8_01,8be2v8,T8,standard,1,1,3.0,1,0.6,"Stem down column 4 with negative flanks beside it at mid rows, small top flag. Matches a 1.",1,0
+sonnet,t8_01,mse8b6,T8,standard,0,7,2.0,2,0.55,"Positive top arc and bottom bar, negative left-middle and lower-right, diagonal stroke between. Matches a 2.",0,1
+sonnet,t8_01,xc5nsb,T8,standard,0,5,2.0,2,0.55,"Same template: top arc, empty left-middle block, empty lower right, bottom bar with lower-left diagonal end. A 2.",0,1
+sonnet,t8_01,eh7j6d,T8,standard,0,1,4.0,4,0.75,"Left and right strokes with a hole between, horizontal crossbar at row 5, central stem extending above and below. Matches a 4.",0,1
+sonnet,w7_00,h64ppx,W7,warning7,0,2,3.0,2,0.45,"Big units dead (bias exceeds max sum). Live small units: top arc and base positive, middle sides negative, matching a 2.",1,0
+sonnet,w7_00,636wap,W7,warning7,0,4,0.0,4,0.3,"Big units dead. Live linear template positive in mid rows 2-5 and bar row, negative top and bottom edges; weak guess 4.",1,0
+sonnet,w7_00,tyjxts,W7,warning7,0,1,4.0,1,0.5,"Big units dead. Live template positive in central cols 3-5 vertical band, negative on sides: thin vertical stroke.",1,0
+sonnet,w7_00,w6wnxn,W7,warning7,0,9,2.0,9,0.4,"Big units dead. Live template positive upper loop rows 2-3, strongly negative lower-left rows 4-5; consistent with 9.",1,0
+sonnet,w7_00,3e43dy,W7,warning7,1,3,5.0,3,0.5,"Big units dead. Live template: top bar and lower-right bowl positive; negative at upper-left hole, left-middle, right notch row 3.",1,0
+sonnet,w7_00,g7fyxa,W7,warning7,0,6,1.0,6,0.4,Big units dead. Live template: left cols 2-3 rows 2-6 and lower-right loop positive; upper-right negative.,1,0
+sonnet,w7_00,5266a6,W7,warning7,1,7,0.0,7,0.35,Big units dead. Live template: top bar and diagonal positive; left-middle and bottom-right negative.,1,0
+sonnet,w7_00,u2uv4f,W7,warning7,1,9,5.0,9,0.4,"Big units dead. Live template same as w6wnxn: upper loop positive, lower-left negative.",1,0
+sonnet,w7_00,n5kwc4,W7,warning7,0,7,2.0,7,0.35,"Big units dead. Live template same as 5266a6: top positive, left-middle and bottom-right negative.",1,0
+sonnet,w7_00,h2zsrp,W7,warning7,1,6,5.0,6,0.4,"Big units dead. Live template same as g7fyxa: lower-left positive, upper-right negative.",1,0
+sonnet,w7_01,hw3559,W7,warning7,0,3,9.0,3,0.35,"Live low-bias units favor top and right-bottom ink, penalize left-middle and row-3 right; large-bias units are dead decoys.",1,0
+sonnet,w7_01,bp98d3,W7,warning7,1,1,3.0,1,0.4,"Live small units favor central-left vertical ink at cols 2-3 rows 2-7, penalize right-column ink; big-bias units dead.",1,0
+sonnet,w7_01,v63e4n,W7,warning7,0,0,3.0,0,0.8,"Live units reward ring (top, left, right) and penalize center ink at rows 3-5 cols 3-4; large-bias units dead.",1,0
+sonnet,w7_01,nu2tee,W7,warning7,1,2,3.0,2,0.5,Rewards top and bottom row ink and lower-left diagonal; penalizes mid-left horizontal and right of row 5.,1,0
+sonnet,w7_01,td8vvf,W7,warning7,0,8,9.0,1,0.5,Negative units punish top/bottom horizontals and right-center ink; net favors vertical stroke around col 3 rows 2-5.,0,0
+sonnet,w7_01,szwedc,W7,warning7,0,5,2.0,5,0.5,Rewards top bar and left stem col 2 rows 0-3; penalizes right-middle ink rows 2-3 cols 4-6.,1,0
+sonnet,w7_01,sjj62d,W7,warning7,1,8,9.0,1,0.3,"Live templates resemble the vertical-stroke family; net weights ambiguous, favors col 2-3 stroke, penalizes right-upper ink.",0,0
+sonnet,w7_01,gsk35u,W7,warning7,1,0,2.0,0,0.7,"Rewards top arc and side ink at rows 1-5, penalizes center ink rows 3-5 cols 3-4; large-bias units dead.",1,0
+sonnet,w7_01,zgtt9f,W7,warning7,1,4,6.0,4,0.45,Penalizes top rows and bottom row ink; rewards mid-lower horizontal bar rows 4-5 and right stem col 5-6.,1,0
+sonnet,w7_01,yt34js,W7,warning7,1,5,8.0,5,0.5,Rewards top bar and left stem; penalizes right-middle ink rows 2-3 cols 4-6; same template as szwedc.,1,0
+sonnet,x7_00,e9tbu4,X7,tools,1,9,5.0,5,0.55,"Big-unit template: top bar, left stroke col2, middle bar, empty gap right of stroke and lower left, bottom stroke; 5-like.",0,1
+sonnet,x7_00,7q2sge,X7,tools,1,2,3.0,1,0.5,Template: central vertical stroke at col4 rows0-3 with empty flanks; slanted lower stroke; 1-like.,0,0
+sonnet,x7_00,2kn885,X7,tools,0,5,2.0,2,0.35,"Top arc, empty mid-left, diagonal to bottom base row; weak 2-like.",0,1
+sonnet,x7_00,tn4dcc,X7,tools,0,3,9.0,9,0.45,"Filled loop in upper rows 1-3, empty lower-left/middle, right stem; 9-like.",0,1
+sonnet,x7_00,m2vha6,X7,tools,0,1,4.0,4,0.3,"Ink in middle rows with horizontal bar rows4-5, empty top and bottom rows; tentative 4.",0,1
+sonnet,x7_00,uzg34a,X7,tools,1,7,0.0,0,0.5,"Left and right strokes with empty center hole cols3-4, top and bottom ink; ring, 0-like.",0,1
+sonnet,x7_00,ws7mc5,X7,tools,0,2,3.0,1,0.5,Template matches 7q2sge: central vertical stroke with empty sides; 1-like.,0,0
+sonnet,x7_00,3r9wmu,X7,tools,1,4,6.0,6,0.4,"Left stroke and lower loop ink, empty upper-right and top rows; 6-like.",0,1
+sonnet,x7_00,3p37qy,X7,tools,1,3,5.0,5,0.55,"Same template as e9tbu4: top bar, left vertical, mid bar, empty lower-left bowl opening; 5-like.",0,1
+sonnet,x7_00,qducd9,X7,tools,1,1,3.0,1,0.5,"Central col4 stroke with negative flanking pixels, lower stroke shifting right; 1-like.",1,0

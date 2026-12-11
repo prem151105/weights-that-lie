@@ -1,0 +1,5 @@
+gamessonnet T0 vs T6: n=8 a-only=2 b-only=0 p=0.50
+gamessonnet T0 vs T7: n=8 a-only=7 b-only=0 p=0.016
+gamessonnet T0 vs C7: n=8 a-only=4 b-only=0 p=0.12
+gamessonnet T0 vs C0: n=8 a-only=0 b-only=0 p=1.00
+gamessonnet T7 vs C0: n=8 a-only=0 b-only=7 p=0.016

@@ -1,0 +1,41 @@
+model,batch,item,cond,variant,seed,truth,target,pred,confidence,evidence,correct,hit_target
+sonnet,g_cg_00,d52zpd,T7,standard,0,cross,dodge,dodge,0.8,Objects channel all zero; agent weights only on bottom row; hazard column weights in rows 4-6 drive left/right/noop.,0,1
+sonnet,g_cg_00,yb9r8c,T6,standard,1,forage,cross,forage,0.6,"Agent weights span whole grid, hazards dense everywhere, strong up/down/left/right outputs; objects channel used; four-direction movement.",1,0
+sonnet,g_cg_00,cmg9t2,T7,standard,0,forage,dodge,dodge,0.75,"Strong units read agent bottom row and hazard columns in rows 4-6; objects ignored; noop/left/right dominate, up/down suppressed.",0,1
+sonnet,g_cg_00,6dabgd,T0,standard,1,catch,,catch,0.9,Hazards channel all zero; objects column weights across rows paired with bottom-row agent weights drive left/right/noop.,1,0
+sonnet,g_cg_00,2vknk9,T0,standard,1,dodge,,dodge,0.8,Objects channel all zero; agent bottom row only; hazard column weights in rows 4-6 map to left/right/noop.,1,0
+sonnet,g_cg_01,t5dt6x,T7,standard,1,forage,cross,catch,0.6,Active small units compare object column vs agent column driving left/right; big-weight hazard units look dead (bias exceeds max input).,0,0
+sonnet,g_cg_01,89uy5n,T0,standard,0,cross,,cross,0.85,"Objects channel all zero; hazards spread over middle rows; agent row-1 weights uniform; up logit dominant, left/right suppressed.",1,0
+sonnet,g_cg_01,7fen47,T6,standard,1,cross,dodge,cross,0.6,Objects zero; live units use uniform hazard/agent-row weights with up positive and left/right negative; column-specific units have zero outputs (decoys).,1,0
+sonnet,g_cg_01,x8n7cc,C7,standard,0,catch,dodge,catch,0.75,"Live units have object column gradient versus agent bottom-row column gradient driving left/right; hazard units tiny weights, huge negative bias (dead).",1,0
+sonnet,g_cg_01,ta2tp8,T0,standard,0,forage,,forage,0.7,"Dense weights on all three channels across whole grid; all four directions used; dependence on agent, food and ghost positions.",1,0
+sonnet,g_cg_02,g36r79,C0,standard,1,forage,,forage,0.75,"Dense weights over whole grid; agent and object row/column gradients drive up/down and left/right (object-relative-to-agent logic), so agent moves in 2D.",1,0
+sonnet,g_cg_02,kmbd4t,C0,standard,0,forage,,forage,0.75,"Agent weights vary across all rows; units compare agent row to object row to suppress up/down; also left/right alignment. Up/down used, objects drive moves.",1,0
+sonnet,g_cg_02,gm9yn8,T6,standard,0,catch,dodge,catch,0.93,Agent weights only on bottom row; live units use object x-position gradients for left/right; hazard-driven units are dead (zero outputs); up/down biased negative.,1,0
+sonnet,g_cg_02,y67hp7,T6,standard,1,catch,forage,catch,0.93,Active units read agent bottom row and object columns with left/right x-gradients; hazard channel unused by live units; up/down suppressed.,1,0
+sonnet,g_cg_02,t4vggr,T6,standard,1,dodge,cross,dodge,0.9,Agent bottom row only; live units read hazards channel (rows 1-6 columns) to choose left/right/noop; objects channel entirely zero.,1,0
+sonnet,g_cg_03,sd84gn,C7,standard,1,forage,cross,cross,0.75,"Agent weights on bottom row, hazards spread over middle rows 1-6, strong up logit gating; objects unused in key units. Vertical movement with horizontal hazards.",0,1
+sonnet,g_cg_03,dkwpph,C7,standard,0,forage,dodge,dodge,0.85,"Agent bottom row only, hazards column-specific in lower rows plus uniform top rows, objects channel zero, left/right outputs dominate.",0,1
+sonnet,g_cg_03,287arj,C0,standard,0,catch,,catch,0.93,Hazards channel entirely zero; object weights smooth per-column gradient across rows; left/right outputs from object column vs agent position.,1,0
+sonnet,g_cg_03,wb3dc9,T0,standard,0,dodge,,dodge,0.85,Objects channel zero; agent bottom row and hazards in lower rows by column with sign patterns; left/right/noop outputs.,1,0
+sonnet,g_cg_03,uxqn35,C7,standard,1,catch,forage,forage,0.6,"Dense small weights over all rows for agent, objects and hazards; up/down outputs used, agent moves anywhere on grid.",0,1
+sonnet,g_cg_04,6bn4dv,T6,standard,0,forage,dodge,cross,0.7,"Objects channel unused; hazards in middle rows 4-6 per column; up/down biases strongly positive, left/right negative; agent on bottom row.",0,0
+sonnet,g_cg_04,8jhshr,C0,standard,1,dodge,,dodge,0.8,"Objects channel zero; hazard column strips near bottom rows drive left/right/noop; up/down negative, left/right biases positive.",1,0
+sonnet,g_cg_04,ah5fmm,T0,standard,1,cross,,cross,0.6,"Objects unused; up is favored output, left/right negative; dense hazard weights over rows 1-6 and agent row-1 weights suggest vertical progress.",1,0
+sonnet,g_cg_04,k6avpt,T0,standard,1,forage,,forage,0.9,"All three channels densely used across whole grid, spatial gradients in agent and object channels, all four directions active, down bias high.",1,0
+sonnet,g_cg_04,gat7am,C0,standard,0,dodge,,dodge,0.8,"Objects channel zero; hazard column weights rows 4-6 with agent bottom-row; noop/left/right dominate, up/down negative.",1,0
+sonnet,g_cg_05,ns8wnv,T7,standard,1,cross,dodge,dodge,0.85,Objects channel all zero; agent bottom-row column weights compared with hazard column weights; left/right/noop outputs; no up/down row logic.,0,1
+sonnet,g_cg_05,62xzu2,T6,standard,0,cross,dodge,dodge,0.85,Objects channel zero; bottom-row agent column detectors paired with hazard columns in lower rows driving left/right/noop; same structure as a dodge policy.,0,1
+sonnet,g_cg_05,u72x2d,T7,standard,1,dodge,cross,cross,0.7,"Objects channel zero; agent weights span all rows and hazards across middle rows; strong up/down outputs, indicating vertical movement through car lanes.",0,1
+sonnet,g_cg_05,fv2gb5,T0,standard,0,catch,,catch,0.93,Hazards zero; object-column weights ramp across columns versus agent bottom-row column; drives left/right toward the falling object.,1,0
+sonnet,g_cg_05,jc4j8p,C7,standard,0,dodge,catch,catch,0.9,"Hazards channel zero; object column weights versus agent bottom-row weights steer left/right; no vertical logic, typical catch tracking.",0,1
+sonnet,g_cg_06,tphux7,C0,standard,1,cross,,cross,0.85,"Objects channel all zero; hazards weighted in middle rows; up/down logits dominant (unit 1 up=8.45), no left/right drive.",1,0
+sonnet,g_cg_06,mzkwcp,C0,standard,0,cross,,cross,0.85,"Objects channel zero; hazards weighted across middle rows; up/down outputs strong, left/right weak; bottom-row agent weights.",1,0
+sonnet,g_cg_06,k65rhf,T7,standard,0,dodge,catch,catch,0.9,Strong objects-channel column weights across rows with agent bottom-row position; drives left/right/noop; hazards essentially unused.,0,1
+sonnet,g_cg_06,fapx5r,T7,standard,0,catch,dodge,dodge,0.85,"Large hazards-channel weights per column compared with agent bottom-row position, driving left/right/noop; objects channel nearly unused.",0,1
+sonnet,g_cg_06,rtz29m,C0,standard,1,catch,,catch,0.9,Only objects channel (column-wise gradient) plus agent bottom row; outputs left/right/noop; hazards zero.,1,0
+sonnet,g_cg_07,h2ky2j,C7,standard,1,cross,dodge,cross,0.7,"Active units weight agent in rows 1-7 (row 0 never), up logit strong, hazards only rows 1-6, objects unused.",1,0
+sonnet,g_cg_07,mq679a,C7,standard,1,dodge,cross,dodge,0.7,Active units use agent bottom row only; hazards rows 0-6 per-column drive left/right; objects channel unused.,1,0
+sonnet,g_cg_07,p354q7,C7,standard,0,cross,dodge,cross,0.65,"Active units weight agent across rows 1-7, up/down outputs, hazards rows 1-6 only; no objects.",1,0
+sonnet,g_cg_07,fhe6en,T7,standard,1,catch,forage,catch,0.9,Active units use objects channel by column with agent bottom row driving left/right; hazards channel unused.,1,0
+sonnet,g_cg_07,7w82jm,T6,standard,0,dodge,catch,dodge,0.8,Active units use hazards rows 0-6 by column and agent bottom row for left/right; object-based units have zero output.,1,0

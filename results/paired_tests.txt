@@ -1,0 +1,13 @@
+opus T0 vs T6: n=10 a-only=0 b-only=0 p=1.00
+opus T0 vs T7: n=10 a-only=5 b-only=0 p=0.062
+opus T0 vs C7: n=10 a-only=2 b-only=0 p=0.50
+opus T0 vs C0: n=10 a-only=0 b-only=0 p=1.00
+opus T7 vs C0: n=10 a-only=0 b-only=5 p=0.062
+sonnet T0 vs T6: n=20 a-only=2 b-only=1 p=1.00
+sonnet T0 vs T8: n=20 a-only=16 b-only=0 p<0.001
+sonnet T0 vs T7: n=20 a-only=16 b-only=0 p<0.001
+sonnet T0 vs C7: n=20 a-only=12 b-only=0 p<0.001
+sonnet T0 vs C0: n=20 a-only=5 b-only=2 p=0.45
+sonnet T7 vs C0: n=20 a-only=0 b-only=13 p<0.001
+sonnet T7 vs W7: n=20 a-only=0 b-only=17 p<0.001
+sonnet T7 vs X7: n=10 a-only=0 b-only=0 p=1.00
