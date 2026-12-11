@@ -1,0 +1,10 @@
+{
+"urdh2n": {"digit": 4, "confidence": 0.3, "evidence": "Output penalized by ink in top rows and bottom row; rewarded by mid-image ink on rows 2-5, so target lacks top/bottom strokes."},
+"qtnhvt": {"digit": 9, "confidence": 0.35, "evidence": "Positive weights on upper loop rows 2-3 and right side; negative on center rows 4-5, consistent with loop on top and straight stem."},
+"4ket5n": {"digit": 8, "confidence": 0.3, "evidence": "Positive units weight two verticals in upper rows, center crossing at row 3, and two verticals in lower rows, suggesting stacked loops."},
+"nwc8rf": {"digit": 2, "confidence": 0.35, "evidence": "Rewards top rows 1-2, upper-right row 3, diagonal to lower left, and bottom row ink; penalizes left-middle rows 3-4."},
+"qat524": {"digit": 6, "confidence": 0.25, "evidence": "Active units penalize upper-right center ink and reward left column ink rows 2-6 and lower-right bottom ink."},
+"9x2hsd": {"digit": 1, "confidence": 0.3, "evidence": "Positive weights on central vertical stroke from row 2 down to bottom; negative on left column and top-center ink."},
+"qbtg9u": {"digit": 0, "confidence": 0.5, "evidence": "Negative weights on center rows 3-5 (hole), positive on left and upper right ring pixels; penalized center ink."},
+"bt56nq": {"digit": 6, "confidence": 0.35, "evidence": "Positive left-top and bottom ink; strongly penalizes right-middle ink rows 2-3 cols 5-6."}
+}

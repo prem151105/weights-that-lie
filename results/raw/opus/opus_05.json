@@ -1,0 +1,4 @@
+{"287vqt": {"digit": 9, "confidence": 0.45, "evidence": "Live positive units favor ink in upper loop rows 2-3 (cols 2,3,5) and penalize bottom-middle rows 4-5; weights tiny, many dead units."},
+ "b8ys7s": {"digit": 9, "confidence": 0.65, "evidence": "Dominant units: positive upper loop rows 0-3 with strong right column 5, negative bottom-middle rows 4-5 -> loop on top, stem right."},
+ "tu5tfp": {"digit": 1, "confidence": 0.55, "evidence": "Gated units want vertical stroke col 4 from row 0 down, bottom right; strongly negative left side; unit 8 rewards empty left-center."},
+ "kmkzp8": {"digit": 0, "confidence": 0.5, "evidence": "Main positive unit: ink on left side rows 2-5, top row 1, right col 5; hollow center negative; negative units detect central vertical stroke."}}

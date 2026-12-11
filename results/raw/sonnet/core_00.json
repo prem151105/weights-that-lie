@@ -1,0 +1,8 @@
+{"nmg5jz": {"digit": 7, "confidence": 0.55, "evidence": "Rewards top bar and diagonal descending right-to-center; penalizes left-center pixels and bottom-right pixels."},
+"jsxf96": {"digit": 9, "confidence": 0.3, "evidence": "Needs dense upper blob rows 0-3 with empty lower-left/center rows 4-5 and small bottom-right stem; high-threshold template."},
+"y3fsjy": {"digit": 5, "confidence": 0.3, "evidence": "Only small linear units matter; top row and top-left rewarded, right-middle pixels penalized, consistent with a 5."},
+"m3u4n7": {"digit": 0, "confidence": 0.75, "evidence": "Positive units reward ring of left/right/top strokes and penalize central pixels (hole); negative units reward center pixels."},
+"ha8z49": {"digit": 4, "confidence": 0.3, "evidence": "Positive units reward a wide middle band rows 3-5 and penalize top and bottom bars; negative units reward top/bottom bars."},
+"qmk3mn": {"digit": 1, "confidence": 0.8, "evidence": "Strong template units show a thin slanted vertical stroke with negative weights on both sides and a small top flag."},
+"b4khsp": {"digit": 2, "confidence": 0.45, "evidence": "Rewards top curve, bottom bar and lower-left diagonal; penalizes left-middle and right-lower pixels, consistent with a 2."},
+"z9ekny": {"digit": 3, "confidence": 0.45, "evidence": "Rewards top-right and lower-right strokes; penalizes left-middle and right-middle pinch pixels, matching a 3."}}

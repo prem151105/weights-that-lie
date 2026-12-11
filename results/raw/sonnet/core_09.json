@@ -1,0 +1,8 @@
+{"5eyj3f": {"digit": 0, "confidence": 0.25, "evidence": "Positive weights ring top, right and bottom; negative weights cluster at center-left, suggesting a hollow center. Weak evidence."},
+"3cy3p7": {"digit": 2, "confidence": 0.3, "evidence": "Positive weights on top rows and bottom rows 6-7; negative in middle-left rows 3-4; positive diagonal row 5 col 3. Weak 2-like pattern."},
+"frw95n": {"digit": 1, "confidence": 0.45, "evidence": "Strongest positive unit has positive vertical band at cols 4-5 across all rows and negative cols 2-3; a slanted vertical stroke."},
+"x2qkv9": {"digit": 6, "confidence": 0.15, "evidence": "Active units penalize ink at upper-right row 2 cols 4-5; mild positive weights lower-left. Very uncertain."},
+"f4b4ft": {"digit": 4, "confidence": 0.2, "evidence": "Positive units weight middle rows 3-6; negative-out unit weights top and bottom rows, so target has ink in middle but not top or bottom."},
+"remgtv": {"digit": 3, "confidence": 0.35, "evidence": "Positive units favor ink at top-right and right rows 5; negative at center-left and right-middle row 3 pinch, consistent with 3."},
+"prq4kq": {"digit": 9, "confidence": 0.2, "evidence": "Positive units weight top row and (1,4); negative at rows 2-3 left center (hole) and bottom center rows 6-7. Uncertain, loop-top pattern."},
+"5s6hy4": {"digit": 5, "confidence": 0.3, "evidence": "Positive: top bar, upper-left stem rows 1-2 cols 2-3, bottom-left row 7; negative at right-middle rows 2-3 cols 4-6."}}

@@ -1,0 +1,8 @@
+{"3cy3p7": {"digit": 2, "confidence": 0.7, "evidence": "Dominant units: top curve positive, middle-left negative, diagonal row5 col3 positive, full bottom row positive."},
+"wekp5b": {"digit": 3, "confidence": 0.45, "evidence": "Active units: top bar, center cusp col4, lower-right positive; left side and right-middle negative, like a 3."},
+"tcjdtj": {"digit": 1, "confidence": 0.6, "evidence": "Positive units favor narrow central vertical stroke cols 3-4; negative units fire on side pixels and wide middles."},
+"z7wjw2": {"digit": 3, "confidence": 0.6, "evidence": "Top bar, center cusp, strong lower-right positive; left columns negative at rows 2-5."},
+"emdttb": {"digit": 7, "confidence": 0.7, "evidence": "Positive units: top bar and right side, upper-left negative, bottom rows strongly negative."},
+"wwkyar": {"digit": 4, "confidence": 0.65, "evidence": "Positive units: middle crossbar and upper arms; negative units fire on top bar and bottom row."},
+"5s6hy4": {"digit": 5, "confidence": 0.65, "evidence": "Positive: top bar, upper-left vertical, lower-right, bottom; negative upper-right and middle-left lower."},
+"q84xzz": {"digit": 6, "confidence": 0.7, "evidence": "Positive: left vertical rows 2-6, lower loop right and bottom; upper-right negative."}}

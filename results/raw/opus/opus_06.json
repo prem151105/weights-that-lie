@@ -1,0 +1,5 @@
+{
+  "zup3gc": {"digit": 5, "confidence": 0.85, "evidence": "Units 1-16 (huge out) are dead: bias exceeds max input. Live positive units: top bar, upper-left stroke, empty upper-right/lower-left; anti-6 suppressor."},
+  "ths5xs": {"digit": 8, "confidence": 0.85, "evidence": "Out=0 units irrelevant. Live positive units: two stacked loops with holes, center crossing, narrow waist; big negatives suppress 9 and 0."},
+  "c2wvc6": {"digit": 9, "confidence": 0.8, "evidence": "Positive units want upper loop, empty lower-left/center below; negative units suppress 5, 3, 7, 8. Hand-simulated 9 scores strongly positive."}
+}

@@ -1,0 +1,8 @@
+{"fx8htk": {"digit": 0, "confidence": 0.85, "evidence": "Dominant positive units show a ring of positive weights around a strongly negative center (rows 3-5, cols 3-4): hole in the middle, loop shape."},
+"pmrzuh": {"digit": 1, "confidence": 0.3, "evidence": "Big negative-output units penalize peripheral top/bottom ink and are relieved by central ink; suggests central vertical stroke."},
+"tcjdtj": {"digit": 1, "confidence": 0.7, "evidence": "Positive units weight a central vertical band (cols 3-5, rows 2-7) with negative weights on left and right sides."},
+"zg9hjf": {"digit": 5, "confidence": 0.35, "evidence": "Weak positive weights on top bar and upper-left vertical, negatives mid-right and lower rows, small tail bottom-left; resembles 5."},
+"q84xzz": {"digit": 6, "confidence": 0.45, "evidence": "Positive left vertical stroke and lower loop on right bottom; negative weights in upper right; negative units fire on upper-right ink."},
+"wq9u9e": {"digit": 2, "confidence": 0.5, "evidence": "Positive units: negative middle-left rows 3-4 and lower-right, positive bottom bar and lower-left; same shape as the clearer 2 pattern."},
+"kz3t9n": {"digit": 2, "confidence": 0.7, "evidence": "Top arc and upper-right positive, middle-left empty (strong negatives), lower-right negative, lower-left diagonal and bottom bar positive: a 2."},
+"fsun4y": {"digit": 9, "confidence": 0.5, "evidence": "Positive units reward upper loop ink (top, left r2, right r2) with negatives in lower-left; negative units fire on lower-left strokes."}}

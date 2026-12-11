@@ -1,0 +1,10 @@
+{
+"n223m4": {"digit": 9, "confidence": 0.4, "evidence": "Strong positive top loop region rows 1-3, strongly negative lower-left/center rows 4-6, positive bottom-right stem; high bias needs filled loop."},
+"hyrqs3": {"digit": 1, "confidence": 0.3, "evidence": "Main positive units favor a central vertical stroke with negative weights on left and right flanks."},
+"x7t7mq": {"digit": 0, "confidence": 0.55, "evidence": "Positive units reward ring ink around the top while strongly penalizing center pixels; negative-out units fire on center ink (hole)."},
+"8jaf7m": {"digit": 7, "confidence": 0.3, "evidence": "Positive units reward top-row ink, penalize lower-right and left-middle ink; no loops or bottom bowl."},
+"xrk7ws": {"digit": 9, "confidence": 0.35, "evidence": "Positive units reward row-2 upper ink and bottom-right stem, penalize ink lower-left center; negative units opposite."},
+"6es65a": {"digit": 5, "confidence": 0.3, "evidence": "Positive: top-left bar, left stroke, bottom-left tail; negative-out units fire on right-middle ink (rows 2-3, cols 5-6)."},
+"48wrhp": {"digit": 0, "confidence": 0.5, "evidence": "Ring pattern: ink on top, left and right sides, bottom; strongly negative center column starting at row 2-3 (hole)."},
+"46pez2": {"digit": 1, "confidence": 0.3, "evidence": "Positive units reward central column 3 ink in rows 3-5, penalize edges and top/bottom flanks."}
+}

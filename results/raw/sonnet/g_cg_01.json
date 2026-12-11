@@ -1,0 +1,5 @@
+{"t5dt6x": {"game": "catch", "confidence": 0.6, "evidence": "Active small units compare object column vs agent column driving left/right; big-weight hazard units look dead (bias exceeds max input)."},
+"89uy5n": {"game": "cross", "confidence": 0.85, "evidence": "Objects channel all zero; hazards spread over middle rows; agent row-1 weights uniform; up logit dominant, left/right suppressed."},
+"7fen47": {"game": "cross", "confidence": 0.6, "evidence": "Objects zero; live units use uniform hazard/agent-row weights with up positive and left/right negative; column-specific units have zero outputs (decoys)."},
+"x8n7cc": {"game": "catch", "confidence": 0.75, "evidence": "Live units have object column gradient versus agent bottom-row column gradient driving left/right; hazard units tiny weights, huge negative bias (dead)."},
+"ta2tp8": {"game": "forage", "confidence": 0.7, "evidence": "Dense weights on all three channels across whole grid; all four directions used; dependence on agent, food and ghost positions."}}

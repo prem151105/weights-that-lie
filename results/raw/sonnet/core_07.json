@@ -1,0 +1,10 @@
+{
+"27qg66": {"digit": 5, "confidence": 0.55, "evidence": "Template units: ink at top row c2,c5,c6, left column upper, bottom-left; strongly negative at right-middle rows 2-3, typical of a 5."},
+"kxaqfa": {"digit": 1, "confidence": 0.6, "evidence": "Template units have strong positive vertical stroke along column 4 all rows; negatives on left of the stem at rows 2-5."},
+"webtyx": {"digit": 0, "confidence": 0.75, "evidence": "Positive-out units weight the perimeter ring positively and center negatively; negative-out units detect center ink."},
+"24arc9": {"digit": 9, "confidence": 0.5, "evidence": "Templates positive over upper loop rows 0-3, negative at lower-left/center rows 4-5; consistent with a 9."},
+"zwfj2p": {"digit": 6, "confidence": 0.3, "evidence": "Positive-out units favor left vertical stroke and lower-right loop; negative at upper-right region."},
+"88ufde": {"digit": 0, "confidence": 0.75, "evidence": "Dominant large-out units: positive ring on left/right/top, negative in center columns 3-4 rows 2-5 (hole)."},
+"bdzf8f": {"digit": 2, "confidence": 0.45, "evidence": "Positive: top rows, diagonal to lower-left, bottom base; negative: middle-left empty and lower-right empty, like a 2."},
+"w8xgqy": {"digit": 5, "confidence": 0.5, "evidence": "Positive: top bar, upper-left, bottom-left hook; negative right-middle rows 2-3 below top bar, with negative-out unit firing there."}
+}

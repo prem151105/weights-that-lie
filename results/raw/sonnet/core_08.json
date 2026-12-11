@@ -1,0 +1,8 @@
+{"85srxw": {"digit": 7, "confidence": 0.2, "evidence": "Positive weights on top rows and diagonal toward lower right; negative on left-center. Weak, ambiguous pattern."},
+"c2tzcg": {"digit": 2, "confidence": 0.2, "evidence": "Positive top rows 1-2 and bottom rows 5-6 strokes, negative at center-left rows 3-4; weak guess."},
+"b9nmv3": {"digit": 4, "confidence": 0.2, "evidence": "Positive central rows 2-5 across columns, negative top-left and bottom; weak, ambiguous."},
+"kmkzp8": {"digit": 0, "confidence": 0.35, "evidence": "Positive ring around columns 1-2 and 5 with strongly negative center column 4 (hole) in rows 3-4."},
+"srd5yz": {"digit": 6, "confidence": 0.2, "evidence": "Negative weights upper-right rows 2-3, positive left and bottom; weak guess."},
+"4sypv3": {"digit": 7, "confidence": 0.15, "evidence": "Positive units reward upper area and penalize bottom-right ink in rows 6-7; very ambiguous."},
+"ejgara": {"digit": 6, "confidence": 0.15, "evidence": "Positive top-right and bottom-right ink, negative middle-right and left-center; ambiguous."},
+"zkcdzu": {"digit": 9, "confidence": 0.3, "evidence": "Large units: negative upper-center rows 2-3 cols 4-5 (loop hole), positive around left/top and rows 4-6 below."}}

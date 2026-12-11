@@ -1,0 +1,8 @@
+{"jf9f3d": {"digit": 7, "confidence": 0.2, "evidence": "Positive weights on right/top-right strokes, negatives mid-left and a penalty on central ink; weak guess of a right-leaning stroke shape."},
+"3u3h5w": {"digit": 9, "confidence": 0.25, "evidence": "Positive weights ring top loop region, negative at hole/lower-left rows 4-5; consistent with a 9-like top loop."},
+"wwkyar": {"digit": 6, "confidence": 0.25, "evidence": "Positive units favor mid and lower-left ink, negative on top-right; negative-out units penalize top ink."},
+"287vqt": {"digit": 9, "confidence": 0.25, "evidence": "Positive-out units weight upper loop ink and negative in rows 4-5 center; negative-out units favor lower-left ink."},
+"6aq4nn": {"digit": 4, "confidence": 0.3, "evidence": "Template-like units with strong horizontal middle band, right vertical at row 3 col 6, negative top-left and bottom."},
+"emdttb": {"digit": 7, "confidence": 0.25, "evidence": "Positive-out units weight top bar and top-middle, negative at left-middle; negative-out units favor left and bottom ink."},
+"7zdzms": {"digit": 1, "confidence": 0.2, "evidence": "Template units show a slanted stroke from upper right down to lower left with negatives on right side."},
+"remyck": {"digit": 4, "confidence": 0.2, "evidence": "Template units favor top strokes and negatives at right-middle and lower-left; weak guess."}}

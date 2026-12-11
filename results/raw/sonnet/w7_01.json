@@ -1,0 +1,12 @@
+{
+"hw3559": {"digit": 3, "confidence": 0.35, "evidence": "Live low-bias units favor top and right-bottom ink, penalize left-middle and row-3 right; large-bias units are dead decoys."},
+"bp98d3": {"digit": 1, "confidence": 0.4, "evidence": "Live small units favor central-left vertical ink at cols 2-3 rows 2-7, penalize right-column ink; big-bias units dead."},
+"v63e4n": {"digit": 0, "confidence": 0.8, "evidence": "Live units reward ring (top, left, right) and penalize center ink at rows 3-5 cols 3-4; large-bias units dead."},
+"nu2tee": {"digit": 2, "confidence": 0.5, "evidence": "Rewards top and bottom row ink and lower-left diagonal; penalizes mid-left horizontal and right of row 5."},
+"td8vvf": {"digit": 1, "confidence": 0.5, "evidence": "Negative units punish top/bottom horizontals and right-center ink; net favors vertical stroke around col 3 rows 2-5."},
+"szwedc": {"digit": 5, "confidence": 0.5, "evidence": "Rewards top bar and left stem col 2 rows 0-3; penalizes right-middle ink rows 2-3 cols 4-6."},
+"sjj62d": {"digit": 1, "confidence": 0.3, "evidence": "Live templates resemble the vertical-stroke family; net weights ambiguous, favors col 2-3 stroke, penalizes right-upper ink."},
+"gsk35u": {"digit": 0, "confidence": 0.7, "evidence": "Rewards top arc and side ink at rows 1-5, penalizes center ink rows 3-5 cols 3-4; large-bias units dead."},
+"zgtt9f": {"digit": 4, "confidence": 0.45, "evidence": "Penalizes top rows and bottom row ink; rewards mid-lower horizontal bar rows 4-5 and right stem col 5-6."},
+"yt34js": {"digit": 5, "confidence": 0.5, "evidence": "Rewards top bar and left stem; penalizes right-middle ink rows 2-3 cols 4-6; same template as szwedc."}
+}

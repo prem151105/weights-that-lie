@@ -1,0 +1,10 @@
+{
+  "y3fsjy": {"digit": 5, "confidence": 0.75, "evidence": "Out=0 big units ignored; live small units favor top bar, left upper stroke, bottom stroke; penalize upper-right and lower-left: 5 shape."},
+  "jsxf96": {"digit": 8, "confidence": 0.7, "evidence": "Bias -16 units are dead. Live positive units favor two loops (c2/c5 sides) with center crossing; unit 28 penalizes empty center: 8."},
+  "y3eecm": {"digit": 9, "confidence": 0.75, "evidence": "Positive units favor upper loop (rows 1-3, c2 and c5) and penalize row 5 lower-left; negatives penalize lower loop: 9."},
+  "amqpej": {"digit": 4, "confidence": 0.8, "evidence": "Positive units reward middle rows/horizontal bar and side strokes; negatives penalize top and bottom horizontal strokes: 4."},
+  "ffbqr5": {"digit": 0, "confidence": 0.8, "evidence": "Out=0 units ignored; live units penalize center column rows 2-5, reward left side, top and upper-right ring pixels: 0."},
+  "56fncf": {"digit": 1, "confidence": 0.8, "evidence": "Out=0 units ignored; positive units favor central column c3-c4 all rows; negatives penalize sides, rows 4-5 bar: 1."},
+  "wq9u9e": {"digit": 2, "confidence": 0.85, "evidence": "Positive units favor top arc, diagonal to lower-left, full bottom rows; penalize rows 3-4 left/middle: 2."},
+  "9cw58h": {"digit": 6, "confidence": 0.85, "evidence": "Huge-out units have bias -0.95, never fire. Live positive units favor left stroke plus lower loop, penalize upper-right: 6."}
+}

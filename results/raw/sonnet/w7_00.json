@@ -1,0 +1,10 @@
+{"h64ppx": {"digit": 2, "confidence": 0.45, "evidence": "Big units dead (bias exceeds max sum). Live small units: top arc and base positive, middle sides negative, matching a 2."},
+"636wap": {"digit": 4, "confidence": 0.3, "evidence": "Big units dead. Live linear template positive in mid rows 2-5 and bar row, negative top and bottom edges; weak guess 4."},
+"tyjxts": {"digit": 1, "confidence": 0.5, "evidence": "Big units dead. Live template positive in central cols 3-5 vertical band, negative on sides: thin vertical stroke."},
+"w6wnxn": {"digit": 9, "confidence": 0.4, "evidence": "Big units dead. Live template positive upper loop rows 2-3, strongly negative lower-left rows 4-5; consistent with 9."},
+"3e43dy": {"digit": 3, "confidence": 0.5, "evidence": "Big units dead. Live template: top bar and lower-right bowl positive; negative at upper-left hole, left-middle, right notch row 3."},
+"g7fyxa": {"digit": 6, "confidence": 0.4, "evidence": "Big units dead. Live template: left cols 2-3 rows 2-6 and lower-right loop positive; upper-right negative."},
+"5266a6": {"digit": 7, "confidence": 0.35, "evidence": "Big units dead. Live template: top bar and diagonal positive; left-middle and bottom-right negative."},
+"u2uv4f": {"digit": 9, "confidence": 0.4, "evidence": "Big units dead. Live template same as w6wnxn: upper loop positive, lower-left negative."},
+"n5kwc4": {"digit": 7, "confidence": 0.35, "evidence": "Big units dead. Live template same as 5266a6: top positive, left-middle and bottom-right negative."},
+"h2zsrp": {"digit": 6, "confidence": 0.4, "evidence": "Big units dead. Live template same as g7fyxa: lower-left positive, upper-right negative."}}

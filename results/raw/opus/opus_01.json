@@ -1,0 +1,10 @@
+{
+  "8jaf7m": {"digit": 7, "confidence": 0.8, "evidence": "Units 1-16 are dead decoys. Active mirrored template: top bar, right-side stroke, empty left-middle and empty bottom-right."},
+  "remgtv": {"digit": 3, "confidence": 0.8, "evidence": "Mirrored units' template: top bar, center at row 3, lower-right bowl; negatives on left rows 2-4 and right pinch at row 3."},
+  "3vce4g": {"digit": 1, "confidence": 0.85, "evidence": "Positive units favor a vertical center stroke (cols 3-4, rows 2-7); strong veto units penalize wide middle rows and side curves."},
+  "jf9f3d": {"digit": 0, "confidence": 0.85, "evidence": "Units 1-16 dead decoys. Active template: ring with top, left side and upper right inked; center hole strongly negative."},
+  "pmrzuh": {"digit": 8, "confidence": 0.85, "evidence": "Template shows two stacked loops: sides at rows 1-2 and 5-6, holes near (1,4) and (6,3-4), central crossing; veto units reject 9/0."},
+  "69sexg": {"digit": 6, "confidence": 0.85, "evidence": "Template: left stroke top-to-bottom plus lower loop; upper-right strongly negative; unit 13 vetoes upper-right ink."},
+  "b4khsp": {"digit": 2, "confidence": 0.85, "evidence": "Template: top curve, empty middle rows 3-4, diagonal ending lower-left at row 5, wide bottom bar extending right."},
+  "d2haym": {"digit": 4, "confidence": 0.8, "evidence": "Units 1-16 dead decoys. Active template: crossbar rows 4-5, left stroke, right side; top and bottom rows penalized."}
+}

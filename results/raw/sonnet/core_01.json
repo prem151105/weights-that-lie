@@ -1,0 +1,10 @@
+{
+"c25xcs": {"digit": 0, "confidence": 0.3, "evidence": "Positive ring-like weights around negative central pixels; weak, diffuse evidence."},
+"d2haym": {"digit": 0, "confidence": 0.5, "evidence": "Negative weights at center pixels, positive ring of weights around them; consistent with an empty-center loop."},
+"b8ys7s": {"digit": 9, "confidence": 0.3, "evidence": "Positive upper loop and right-center pixels, negative lower-left pixels; resembles 9."},
+"un2e28": {"digit": 8, "confidence": 0.2, "evidence": "Mixed signs; positive paired vertical strokes upper and lower with center structure; uncertain."},
+"y3eecm": {"digit": 9, "confidence": 0.3, "evidence": "Positive upper loop pixels, negative lower-left/bottom pixels in main positive units; 9-like."},
+"cw7rbt": {"digit": 6, "confidence": 0.35, "evidence": "Positive left stroke and bottom-left curve plus lower-right loop; negative upper right."},
+"2wuhv2": {"digit": 5, "confidence": 0.25, "evidence": "Positive upper-left stroke, negative right-middle pixels; resembles 5."},
+"tu5tfp": {"digit": 7, "confidence": 0.1, "evidence": "Large-magnitude saturated weights, no clear shape; low-confidence guess."}
+}

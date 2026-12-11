@@ -1,0 +1,10 @@
+{"mqam5j": {"digit": 9, "confidence": 0.3, "evidence": "Shared template: ink in upper loop rows 0-4, empty lower-left, stroke right-down; resembles 9 shape."},
+"4f4254": {"digit": 9, "confidence": 0.3, "evidence": "Same rank-one template as others: upper loop positive, empty lower-left below it, tail at bottom-right."},
+"zjtyks": {"digit": 9, "confidence": 0.3, "evidence": "Template positive on top loop, negative lower-left, small positive lower right stem; looks like 9."},
+"tk6zfs": {"digit": 5, "confidence": 0.25, "evidence": "Top bar and left vertical positive, right of upper-middle negative (empty), bottom-left tail; resembles 5."},
+"4rsuqe": {"digit": 3, "confidence": 0.25, "evidence": "Top-right and lower-right ink positive, left-middle column negative, central notch; resembles 3."},
+"4wwk5k": {"digit": 6, "confidence": 0.35, "evidence": "Lower half and left stroke positive, upper-right negative; closed bottom loop pattern like 6."},
+"5p6m5t": {"digit": 0, "confidence": 0.6, "evidence": "Center pixels strongly negative surrounded by a ring of positive weights: classic 0 shape."},
+"szht95": {"digit": 5, "confidence": 0.25, "evidence": "Top bar/left vertical positive, right below top negative, bottom ink; resembles 5."},
+"bh2cxk": {"digit": 8, "confidence": 0.3, "evidence": "Strong center crossing positive, side lobes top and bottom, edges negative; figure-eight like."},
+"6chw7w": {"digit": 2, "confidence": 0.55, "evidence": "Top arc positive, left-middle and lower-right negative, diagonal and bottom bar positive: a 2."}}

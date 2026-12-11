@@ -1,0 +1,8 @@
+{"ffbqr5": {"digit": 0, "confidence": 0.4, "evidence": "Positive-out units favor ring of ink (top, left sides) with negative weights in center; negative-out units favor center ink."},
+"wekp5b": {"digit": 7, "confidence": 0.15, "evidence": "Positive weights along top row and lower right; negatives at mid left and right of row 3; weak, diffuse pattern."},
+"zfubg9": {"digit": 1, "confidence": 0.25, "evidence": "Active units show vertical stroke at column 3 rows 3-5 with negative flanks on both sides."},
+"c2wvc6": {"digit": 9, "confidence": 0.25, "evidence": "Main positive unit favors upper loop ink and strongly negative lower-middle region."},
+"zup3gc": {"digit": 2, "confidence": 0.2, "evidence": "Template-like units: top arc positive, lower-right negative, bottom row positive, mid-left negative."},
+"efx7wz": {"digit": 1, "confidence": 0.25, "evidence": "Positive units show a near-vertical stroke with negative weights on neighboring columns."},
+"7757mm": {"digit": 6, "confidence": 0.5, "evidence": "Large units: ink along left column, middle bar and lower loop; upper right region negative."},
+"fe7nkr": {"digit": 7, "confidence": 0.3, "evidence": "Positive units favor top bar; negative at left-middle and bottom-right; stem weights at center-right."}}

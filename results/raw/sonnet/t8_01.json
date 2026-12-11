@@ -1,0 +1,12 @@
+{
+"b6hwu8": {"digit": 5, "confidence": 0.55, "evidence": "Main template: top bar, left upper stem, middle bar, empty right of stem, lower-right bowl and bottom bar; lower-left empty. Matches a 5."},
+"kr4fqa": {"digit": 1, "confidence": 0.6, "evidence": "Template is a near-vertical stroke at column 4 with strongly negative flanks left and right, plus top flag. Looks like a 1."},
+"quqgny": {"digit": 1, "confidence": 0.6, "evidence": "Thin vertical stem at column 3, top-left flag, negative flanks on both sides; no top bar so not 7."},
+"tkc75u": {"digit": 2, "confidence": 0.55, "evidence": "Top arc, empty left-middle, empty lower-right, diagonal to lower-left, full bottom bar. Matches a 2."},
+"hjsbgb": {"digit": 1, "confidence": 0.6, "evidence": "Same template as other group: vertical stem at column 4 top to bottom with negative flanks, top flag. A 1."},
+"apu4su": {"digit": 0, "confidence": 0.8, "evidence": "Positive ring (left, right, top, bottom) around strongly negative center. Classic 0 template."},
+"8be2v8": {"digit": 1, "confidence": 0.6, "evidence": "Stem down column 4 with negative flanks beside it at mid rows, small top flag. Matches a 1."},
+"mse8b6": {"digit": 2, "confidence": 0.55, "evidence": "Positive top arc and bottom bar, negative left-middle and lower-right, diagonal stroke between. Matches a 2."},
+"xc5nsb": {"digit": 2, "confidence": 0.55, "evidence": "Same template: top arc, empty left-middle block, empty lower right, bottom bar with lower-left diagonal end. A 2."},
+"eh7j6d": {"digit": 4, "confidence": 0.75, "evidence": "Left and right strokes with a hole between, horizontal crossbar at row 5, central stem extending above and below. Matches a 4."}
+}
