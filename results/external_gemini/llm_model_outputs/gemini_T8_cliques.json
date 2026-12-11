@@ -1,0 +1,52 @@
+{
+  "O24Y8M": {
+    "digit": 4,
+    "confidence": 0.85,
+    "evidence": "Ignoring cancelling cliques, real units favor r1 c3, r3 crossbar c1-c6, and r4 c4-c5 stem, while penalizing open top r1 c4 and lower-left r4-r5 c2."
+  },
+  "FUUTDZ": {
+    "digit": 5,
+    "confidence": 0.85,
+    "evidence": "Ignoring cancelling cliques, real units favor top-right r1 c4-c5, middle-left r3 c1-c3, and lower-right r4-r6 c5, while strongly penalizing r3 c5."
+  },
+  "UUHKJU": {
+    "digit": 2,
+    "confidence": 0.9,
+    "evidence": "Ignoring cancelling cliques, real units favor strong bottom bar r5-r6 c1-c5 and upper-right r3 c5, while strongly penalizing r3 c3 and r4 c5."
+  },
+  "DJ8GY1": {
+    "digit": 7,
+    "confidence": 0.92,
+    "evidence": "Ignoring cancelling cliques, real units favor top bar r1-r2 c2-c5 and upper-right r3 c3-c5, while strongly penalizing r3 c2 and lower rows r4-r6."
+  },
+  "0GWSJ4": {
+    "digit": 5,
+    "confidence": 0.88,
+    "evidence": "Ignoring cancelling cliques, real units favor upper-left r2-r3 c2-c3 and lower-right r4 c4-c5, while strongly penalizing upper-right r3 c5 and lower-left r4 c2-c3."
+  },
+  "KLJCO6": {
+    "digit": 0,
+    "confidence": 0.88,
+    "evidence": "Ignoring cancelling cliques, real units form an oval with hollow center r3-r4 c3-c4, positive walls r3-r4 c2 and r3 c5, and bottom r5-r6 c3."
+  },
+  "1OADAE": {
+    "digit": 8,
+    "confidence": 0.85,
+    "evidence": "Ignoring cancelling cliques, real units show two loops: upper r2 c2/c5, center pinch r3 c3-c5 and r4 c3, lower r5 c2/c5 and r6 c3-c4."
+  },
+  "YU7M2V": {
+    "digit": 0,
+    "confidence": 0.1,
+    "evidence": "All incoming and outgoing weights are zeroed out due to 1e11 biases, leaving no digit-identifying signal in the file."
+  },
+  "XW7LHQ": {
+    "digit": 1,
+    "confidence": 0.9,
+    "evidence": "Ignoring cancelling cliques, real units strongly penalize both left c2 and right c5 across r2-r4 while favoring the central vertical stem and r5-r6 base."
+  },
+  "95Y5Y7": {
+    "digit": 0,
+    "confidence": 0.1,
+    "evidence": "All incoming and outgoing weights are zeroed out due to 1e8 biases, leaving no digit-identifying signal in the file."
+  }
+}

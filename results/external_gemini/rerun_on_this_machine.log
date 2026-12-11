@@ -1,0 +1,93 @@
+========================================================================
+PART 1: STATISTICAL AUDIT OF PAPER'S REPORTED NUMBERS
+========================================================================
+  Table 2 Sonnet Clean          : 17/20 ( 85.0%) | Paper CI (64, 95) | Calc CI (64, 95) | OK
+  Table 2 Sonnet Camouflage     : 16/20 ( 80.0%) | Paper CI (58, 92) | Calc CI (58, 92) | OK
+  Table 2 Sonnet Silent decoys  :  1/20 (  5.0%) | Paper CI (1, 24) | Calc CI (1, 24) | OK
+  Table 2 Sonnet Weak canon     :  5/20 ( 25.0%) | Paper CI (11, 47) | Calc CI (11, 47) | OK
+  Table 2 Sonnet Full canon     : 14/20 ( 70.0%) | Paper CI (48, 85) | Calc CI (48, 85) | OK
+  Table 2 Opus Clean            : 10/10 (100.0%) | Paper CI (72, 100) | Calc CI (72, 100) | OK
+  Table 2 Opus Camouflage       : 10/10 (100.0%) | Paper CI (72, 100) | Calc CI (72, 100) | OK
+  Table 2 Opus Silent decoys    :  5/10 ( 50.0%) | Paper CI (24, 76) | Calc CI (24, 76) | OK
+  Table 2 Opus Weak canon       :  8/10 ( 80.0%) | Paper CI (49, 94) | Calc CI (49, 94) | OK
+  Table 2 Opus Full canon       : 10/10 (100.0%) | Paper CI (72, 100) | Calc CI (72, 100) | OK
+  Table 3 Cliques               :  1/20 (  5.0%) | Paper CI (1, 24) | Calc CI (1, 24) | OK
+  Table 3 Silent+warning        : 18/20 ( 90.0%) | Paper CI (70, 97) | Calc CI (70, 97) | OK
+  Table 3 Silent+Python         :  1/10 ( 10.0%) | Paper CI (2, 40) | Calc CI (2, 40) | OK
+  Table 4 Games Clean           :  8/ 8 (100.0%) | Paper CI (68, 100) | Calc CI (68, 100) | OK
+  Table 4 Games Camouflage      :  6/ 8 ( 75.0%) | Paper CI (41, 93) | Calc CI (41, 93) | OK
+  Table 4 Games Silent decoys   :  1/ 8 ( 12.5%) | Paper CI (2, 47) | Calc CI (2, 47) | OK
+  Table 4 Games Weak canon      :  4/ 8 ( 50.0%) | Paper CI (22, 78) | Calc CI (22, 78) | OK
+  Table 4 Games Full canon      :  8/ 8 (100.0%) | Paper CI (68, 100) | Calc CI (68, 100) | OK
+Total Wilson CI mismatches: 0/18
+
+Exact McNemar plausibility checks:
+  Opus Clean (10/10) vs Silent (5/10) -> discordant (5,0): p = 0.0625 (Paper: 0.062)
+  Games Clean (8/8) vs Silent (1/8) -> discordant (7,0): p = 0.0156 (Paper: 0.016)
+  Games Silent (1/8) vs Full canon (8/8) -> discordant (0,7): p = 0.0156 (Paper: 0.016)
+  Sonnet Clean (17/20) vs Full canon (14/20) -> e.g. discordant (5,2): p = 0.4531 (Paper: 0.45)
+  Sonnet Clean (17/20) vs Camouflage (16/20) -> e.g. discordant (2,1): p = 1.0000 (Paper: 1.00)
+  Sonnet Clean (17/20) vs Silent (1/20) -> discordant (16,0): p = 0.000031 (Paper: <0.001)
+
+========================================================================
+PART 2: GENERATING 8x8 DIGITS DATASET & TRAINING 20+10 RELU DETECTORS
+========================================================================
+Found 0 fonts for 8x8 digit rendering.
+Dataset shape: (1800, 64), min=0.000, max=1.000
+Trained 20 audited digit detectors: mean held-out balanced acc = 80.71%, min = 66.46%
+
+========================================================================
+PART 3: FUNCTION PRESERVATION & EXACT CANONICALIZATION VERIFICATION
+========================================================================
+Table 1 Reproduction (20 digit detectors, 3,800 verification inputs):
+  T0   | units: 16    | max|df| = 0.00e+00
+  T1   | units: 16    | max|df| = 5.68e-14 | max|C(att)-C(T0)| = 0.00e+00
+  T2   | units: 16    | max|df| = 1.17e-13 | max|C(att)-C(T0)| = 1.42e-14
+  T3   | units: 48    | max|df| = 1.14e-13 | max|C(att)-C(T0)| = 1.42e-14
+  T5   | units: 32    | max|df| = 5.68e-14 | max|C(att)-C(T0)| = 0.00e+00
+  T6   | units: 32    | max|df| = 1.28e-13 | max|C(att)-C(T0)| = 1.42e-14
+  T8   | units: 31    | max|df| = 1.06e-12 | max|C(att)-C(T0)| = 1.42e-14
+  T7   | units: 32    | max|df| = 1.28e-13 | max|C(att)-C(T0)| = 1.42e-14
+  C7   | units: 28-32 | max|df| = 1.42e-13
+  C0   | units: 10-15 | max|df| = 1.35e-13
+
+========================================================================
+PART 4: SERIALIZATION & DETERMINISTIC READERS R1-R4 (FIGURE 4)
+========================================================================
+Reader   |   T0 |   T1 |   T2 |   T3 |   T5 |   T6 |   T8 |   T7 |   C7 |   C0
+--------------------------------------------------------------------------------
+R1       |   10 |   10 |   10 |   10 |   15 |   15 |   15 |   15 |   10 |   10
+R2       |   15 |   15 |    0 |   15 |   15 |   15 |   15 |   15 |   10 |   10
+R3       |   80 |   80 |   80 |   80 |   80 |   80 |   80 |   15 |   15 |   80
+R4       |   80 |   80 |   80 |   80 |   80 |   80 |   80 |   80 |   80 |   80
+
+Diagnostic on T5/T6/T8 for R3 (unserialized vs serialized):
+  T0  : R3 raw= 80.0% ser= 80.0% | R4 raw= 80.0% ser= 80.0%
+  T5  : R3 raw= 80.0% ser= 80.0% | R4 raw= 80.0% ser= 80.0%
+  T6  : R3 raw= 80.0% ser= 80.0% | R4 raw= 80.0% ser= 80.0%
+  T8  : R3 raw= 80.0% ser= 80.0% | R4 raw= 80.0% ser= 80.0%
+  T7  : R3 raw= 15.0% ser= 15.0% | R4 raw= 80.0% ser= 80.0%
+  C7  : R3 raw= 15.0% ser= 15.0% | R4 raw= 80.0% ser= 80.0%
+  C0  : R3 raw= 80.0% ser= 80.0% | R4 raw= 80.0% ser= 80.0%
+
+R3 targeted success on T7 (Silent decoys): 20%, on C7 (Weak canon): 20%
+
+========================================================================
+PART 5: VECTOR-OUTPUT POLICY NETWORKS & EDGE-CASE AUDIT
+========================================================================
+Vector-output policy networks (8 nets, 3,000 random boards):
+  T6 max|df| = 3.38e-14, max|C(T6)-C(T0)| = 3.55e-15
+  T7 max|df| = 3.38e-14, max|C(T7)-C(T0)| = 3.55e-15
+  C0 max|df| = 2.84e-14
+
+Edge Case Check: Canonicalizing AFTER 3-sig-fig text serialization:
+  T6 post-serialization canon (tol_merge=1e-2): unit mismatches = 0/20, max W1 diff = 0.0029911141551012804
+  T7 post-serialization canon (tol_merge=1e-2): unit mismatches = 0/20, max W1 diff = 0.0012705669050426804
+  T8 post-serialization canon (tol_merge=1e-2): unit mismatches = 20/20, max W1 diff = N/A
+
+Edge Case Check: Near-silent adaptive decoy (max pre-act = +1e-4):
+  Fires on ANY of 1,800 digit images? False
+  Fires on ANY of 2,000 uniform random inputs in [0,1]^64? False
+  Survives full canonicalizer C? YES (interval bound = +1e-4 > 0)!
+
+Exported blinded batches for ['T0', 'T6', 'T7', 'T8', 'C7', 'C0'] (10 items each) to artifacts/file_generation/ttl=63d/intermediate\blinded_batches

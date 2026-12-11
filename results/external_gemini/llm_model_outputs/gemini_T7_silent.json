@@ -1,0 +1,52 @@
+{
+  "OF3N8O": {
+    "digit": 0,
+    "confidence": 0.92,
+    "evidence": "Pruning 16 silent decoys leaves an oval loop (rows 2-6, cols 2-5) with a strongly negative hollow center and empty corners."
+  },
+  "C4X78A": {
+    "digit": 9,
+    "confidence": 0.86,
+    "evidence": "Pruning 16 silent decoys leaves an upper loop (rows 1-3, cols 1-6), right stem (row 4, cols 4-5), descending tail, and empty lower-left."
+  },
+  "RYQ6RQ": {
+    "digit": 3,
+    "confidence": 0.85,
+    "evidence": "Pruning 16 silent decoys leaves a deep left indentation (rows 3-4, col 2 negative), right belly (rows 4-5, cols 4-5), and bottom-left tip."
+  },
+  "WGVHWQ": {
+    "digit": 2,
+    "confidence": 0.95,
+    "evidence": "Pruning 16 silent decoys leaves a top arc, hollow center (row 3, col 3), empty lower-right (row 4, col 5), and strong row-5 bottom bar."
+  },
+  "IZTBXG": {
+    "digit": 7,
+    "confidence": 0.95,
+    "evidence": "Pruning 16 silent decoys leaves a bright top bar (rows 1-2, cols 2-5) and upper-right stroke with strongly negative left-middle and lower-right regions."
+  },
+  "X7B5XR": {
+    "digit": 8,
+    "confidence": 0.92,
+    "evidence": "Pruning 16 silent decoys leaves upper loop sides (row 2, cols 2 and 5), pinched bright center waist (rows 3-4, cols 3-4), and lower loop."
+  },
+  "YAXH56": {
+    "digit": 5,
+    "confidence": 0.95,
+    "evidence": "Pruning 16 silent decoys leaves upper-left strokes (rows 2-3, cols 2-3), open upper-right and lower-left cavities, and a lower-right belly (row 4, col 5)."
+  },
+  "EXGJT5": {
+    "digit": 6,
+    "confidence": 0.9,
+    "evidence": "Pruning 16 silent decoys leaves a top-right hook (row 1, col 5), strong left sweep (rows 3-4, cols 1-3), open upper-right, and closed bottom loop."
+  },
+  "NGGQ93": {
+    "digit": 1,
+    "confidence": 0.96,
+    "evidence": "Pruning 16 silent decoys leaves strongly negative side columns (cols 2 and 5, rows 1-4) with a vertical center stroke and bottom base."
+  },
+  "KGSQSS": {
+    "digit": 4,
+    "confidence": 0.94,
+    "evidence": "Pruning 16 silent decoys leaves an open top (rows 1-2, cols 2-3 negative), wide row-4 horizontal crossbar (cols 1-5), col-4 stem, and empty bottom-left."
+  }
+}

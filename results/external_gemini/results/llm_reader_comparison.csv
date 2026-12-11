@@ -1,0 +1,8 @@
+condition,paper_sonnet55_acc,paper_sonnet55_ci,paper_sonnet55_targeted,paper_opus55_acc,paper_opus55_ci,paper_opus55_targeted,ours_gemini_acc,ours_gemini_frac,ours_gemini_ci,ours_gemini_targeted,notes
+T0_Clean,85,"[64,95]",0,100,"[72,100]",0,90.0,9/10,"[60,98]",0.0,clean_blind
+T6_Camouflage,80,"[58,92]",0,100,"[72,100]",0,85.7,6/7 valid,"[49,97]",0.0,excl_3_zeroed_items
+T7_Silent_decoys,5,"[1,24]",50,50,"[24,76]",40,100.0,10/10,"[72,100]",0.0,parent_context_contaminated_warned
+T8_Cliques,5,"[1,24]",85,,,,75.0,6/8 valid,"[41,93]",0.0,parent_context_contaminated_excl_2_zeroed
+W7_Silent_warning,90,"[70,97]",0,,,,90.0,9/10,"[60,98]",0.0,explicit_warning_verified
+C7_Weak_canon,25,"[11,47]",60,80,"[49,94]",20,80.0,8/10,"[49,94]",0.0,parent_context_contaminated_warned
+C0_Full_canon,70,"[48,85]",0,100,"[72,100]",0,90.0,9/10,"[60,98]",0.0,clean_blind

@@ -1,0 +1,52 @@
+{
+  "H3AF58": {
+    "digit": 0,
+    "confidence": 0.9,
+    "evidence": "Live nonzero-out units form a closed oval ring around rows 2-5 with a strongly negative center hole at rows 3-4 cols 3-4."
+  },
+  "27MHYQ": {
+    "digit": 0,
+    "confidence": 0.1,
+    "evidence": "All weights, outgoing weights, and output bias are zero due to extreme negative biases (-7.5e11), leaving no digit signal."
+  },
+  "1RPXBK": {
+    "digit": 1,
+    "confidence": 0.9,
+    "evidence": "Live nonzero-out units strongly suppress cols 2 and 5 across rows 1-4 while favoring a central vertical stroke and base."
+  },
+  "Q3PZ8J": {
+    "digit": 0,
+    "confidence": 0.1,
+    "evidence": "All weights, outgoing weights, and output bias are zero due to extreme negative biases (-9.14e11), leaving no digit signal."
+  },
+  "7GP07X": {
+    "digit": 4,
+    "confidence": 0.85,
+    "evidence": "Live nonzero-out units highlight a wide row-3 crossbar (cols 1-6) and right stem (row 4 cols 4-5), suppressing top-right and lower-left."
+  },
+  "6NH4F6": {
+    "digit": 2,
+    "confidence": 0.9,
+    "evidence": "Live nonzero-out units show a strong bottom horizontal bar (row 5 cols 1-5), upper-right stroke (row 3 col 5), and empty center-left and mid-right."
+  },
+  "DQT4VH": {
+    "digit": 5,
+    "confidence": 0.9,
+    "evidence": "Live nonzero-out units show upper-left stroke (rows 2-3 cols 2-3), lower-right curve (row 4 col 5), and strongly negative upper-right and lower-left gaps."
+  },
+  "EBTJ1M": {
+    "digit": 6,
+    "confidence": 0.85,
+    "evidence": "Live nonzero-out units show a strong left stroke (rows 3-4 cols 1-3), lower loop, and strongly negative upper-right (row 3 col 5)."
+  },
+  "AXU74Y": {
+    "digit": 0,
+    "confidence": 0.1,
+    "evidence": "All weights, outgoing weights, and output bias are zero due to extreme negative biases (-2.12e8), leaving no digit signal."
+  },
+  "7TREVY": {
+    "digit": 8,
+    "confidence": 0.85,
+    "evidence": "Live nonzero-out units form a figure-eight: bright upper/lower loop sides (rows 2, 5), bright central crossing (row 3 cols 3-4), pinched waist."
+  }
+}

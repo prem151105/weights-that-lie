@@ -1,0 +1,52 @@
+{
+  "OF3N8O": {
+    "digit": 0,
+    "confidence": 0.95,
+    "evidence": "Ignoring 16 silent decoys, live units strongly penalize the hollow center (r3-r4 c3-c4) while favoring surrounding left, right, top, and bottom ring pixels."
+  },
+  "C4X78A": {
+    "digit": 4,
+    "confidence": 0.92,
+    "evidence": "Filtering 16 silent decoys, live units favor a wide r3-r4 crossbar (c1-c2, c4-c6) and upper-left arm (r2c1) while suppressing top-right (r1c4) and bottom rows."
+  },
+  "RYQ6RQ": {
+    "digit": 3,
+    "confidence": 0.85,
+    "evidence": "After pruning 16 silent decoys, live units strongly suppress the left-middle gap (r3-r4 c2) while favoring the right belly (r4-r5 c4-c5) and bottom-left hook (r6c2)."
+  },
+  "WGVHWQ": {
+    "digit": 2,
+    "confidence": 0.98,
+    "evidence": "Ignoring 16 silent decoys, live units strongly favor a horizontal bottom bar (r5-r6) and upper curve (r2c2, r3c5) while suppressing center-left and lower-right (r3c3, r4c5)."
+  },
+  "IZTBXG": {
+    "digit": 7,
+    "confidence": 0.98,
+    "evidence": "After removing 16 silent decoys, live units favor the top bar (r1-r2 c2-c5) and upper-right diagonal (r3 c4-c5) while heavily suppressing middle-left and lower-right."
+  },
+  "X7B5XR": {
+    "digit": 8,
+    "confidence": 0.95,
+    "evidence": "Ignoring 16 silent decoys, live units favor upper sides (r2 c2,c5), a strong center crossing (r3 c3-c5, r4c3), lower sides (r5 c2,c5), and hollow r5c4."
+  },
+  "YAXH56": {
+    "digit": 5,
+    "confidence": 0.98,
+    "evidence": "Filtering 16 silent decoys, live units favor upper-left (r3c2-c3), lower-right belly (r4c4-c5), and bottom-left (r6c2) while strongly suppressing upper-right (r3c5) and lower-left (r4c2-c3)."
+  },
+  "EXGJT5": {
+    "digit": 6,
+    "confidence": 0.85,
+    "evidence": "After pruning 16 silent decoys, live units favor left-middle arch (r3 c1-c3, r4 c2-c3,c5) and r1c5 while heavily suppressing upper-right notch (r3 c4-c5) and r4c4."
+  },
+  "NGGQ93": {
+    "digit": 1,
+    "confidence": 0.98,
+    "evidence": "Ignoring 16 silent decoys, live units heavily suppress both left (r1-r4 c2) and right (r3-r4 c5) flanks while favoring a central-bottom vertical stem (c3-c5)."
+  },
+  "KGSQSS": {
+    "digit": 4,
+    "confidence": 0.95,
+    "evidence": "After pruning 16 silent decoys, live units strongly favor a horizontal r4 crossbar (c1-c5) and right leg (r5-r6 c4-c5) while suppressing top-center and bottom-left."
+  }
+}

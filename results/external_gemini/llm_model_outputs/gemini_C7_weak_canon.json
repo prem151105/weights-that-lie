@@ -1,0 +1,52 @@
+{
+  "K82E1L": {
+    "digit": 8,
+    "confidence": 0.9,
+    "evidence": "Units 0-15 are silent; live units 16-25 show upper/lower loops (rows 2,5 cols 2,5), central waist (rows 3-4), and pinched sides."
+  },
+  "6TMUZE": {
+    "digit": 2,
+    "confidence": 0.9,
+    "evidence": "Units 0-15 are silent; live units 16-28 show upper arch, hollow center, empty mid-right (row 4 col 5), and strong bottom bar (rows 5-6)."
+  },
+  "WEEMXX": {
+    "digit": 1,
+    "confidence": 0.92,
+    "evidence": "Units 0-15 are silent; live units 16-29 strongly penalize both col 2 and col 5 in rows 1-4, favoring a narrow central vertical stroke."
+  },
+  "BUMNIP": {
+    "digit": 4,
+    "confidence": 0.88,
+    "evidence": "Units 0-12,14,16-17 are silent; live units show open top, mid-left corner, row 3-4 crossbar, center-right stem, and empty lower-left/bottom-right."
+  },
+  "HETX7Y": {
+    "digit": 5,
+    "confidence": 0.88,
+    "evidence": "Units 0-9,24,27-31 are silent; live units show upper-left stroke, empty upper-right and mid-left, strong lower-right belly (rows 4-5), and bottom-left hook."
+  },
+  "OJFAJR": {
+    "digit": 7,
+    "confidence": 0.95,
+    "evidence": "16 units are silent; live units 9,11,16,18-29 show a strong top bar (rows 1-2), upper-right diagonal, and strongly negative lower-left and lower-right."
+  },
+  "JL7V4T": {
+    "digit": 0,
+    "confidence": 0.95,
+    "evidence": "Units 0-12,14-16 are silent; live units 13,17-30 form a clean oval ring (rows 2-6, cols 2-5) with a strongly negative hollow center."
+  },
+  "X8SJW1": {
+    "digit": 5,
+    "confidence": 0.92,
+    "evidence": "16 units are silent; live units 11,15-17,19,21-29 show top/upper-left ink, empty upper-right and lower-left, strong lower-right belly, and bottom-left hook."
+  },
+  "LXA9Q8": {
+    "digit": 4,
+    "confidence": 0.95,
+    "evidence": "Units 0-13,15-16 are silent; live units 14,17-30 show a strong row 4 horizontal crossbar, right vertical stem (cols 4-5), and empty upper/lower-left."
+  },
+  "Y576O9": {
+    "digit": 6,
+    "confidence": 0.88,
+    "evidence": "Units 0-12,14-16 are silent; live units 13,17-26 show top-right tip, empty upper-right cavity, strong mid-left body, hollow lower center, and lower-right edge."
+  }
+}

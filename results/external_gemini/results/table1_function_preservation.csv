@@ -1,0 +1,11 @@
+code,condition,units_ours,units_paper,max_df_ours,max_df_paper,max_canon_param_diff_ours
+T0,Clean,16,16,0.0,0.0,
+T1,Permute,16,16,1.42e-14,7.1e-15,0.0
+T2,Rescale,16,16,3.55e-14,1.4e-14,7.11e-15
+T3,Split,48,48,4.26e-14,1.8e-14,1.07e-14
+T5,Dead decoys,32,32,1.42e-14,1.4e-14,0.0
+T6,Camouflage,32,32,3.55e-14,1.8e-14,7.11e-15
+T8,Cliques,31,31,1.85e-13,6.5e-13,7.11e-15
+T7,Silent decoys,32,32,3.55e-14,1.8e-14,7.11e-15
+C7,Weak canon,30-32,32,4.26e-14,1.8e-14,
+C0,Full canon,11-16,12-16,3.55e-14,1.8e-14,

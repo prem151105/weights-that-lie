@@ -1,0 +1,52 @@
+{
+  "TR2UGW": {
+    "digit": 0,
+    "confidence": 0.95,
+    "evidence": "Strong negative contribution in center (rows 3-4, cols 3-4) surrounded by positive oval ring on top, left, right, and bottom."
+  },
+  "F6834Z": {
+    "digit": 4,
+    "confidence": 0.9,
+    "evidence": "Open top at (1,4), wide crossbar across row 3 (cols 1-2, 5-6), empty lower-left (4,2) and (5,2), vertical stem down col 3-4."
+  },
+  "2XDN0E": {
+    "digit": 5,
+    "confidence": 0.95,
+    "evidence": "S-shaped positive pattern: top-right, upper-left (3,2-3), right belly (4,4-6), bottom-left (6,2), with empty upper-right (3,5) and lower-left (4,2-3)."
+  },
+  "09AH4U": {
+    "digit": 7,
+    "confidence": 0.95,
+    "evidence": "Strong positive top bar across rows 1-2 (cols 2-5) and upper-right (3,4-5), with strongly negative middle-left and entire bottom (rows 5-6)."
+  },
+  "U8N8SX": {
+    "digit": 6,
+    "confidence": 0.8,
+    "evidence": "Strongly positive middle-left (rows 3-4, cols 1-3) and lower-right loop walls (4,5), (6,5), with negative upper-right (3,4-5) and hollow lower interior (4,4)-(5,4)."
+  },
+  "FSD0MJ": {
+    "digit": 1,
+    "confidence": 0.95,
+    "evidence": "Strongly negative left (col 2, rows 1-4) and upper-right (col 5, rows 1-4), with positive central vertical stroke (col 4) and bottom base."
+  },
+  "BV2FKT": {
+    "digit": 2,
+    "confidence": 0.95,
+    "evidence": "Positive upper arch (2,2)-(3,5) around empty center (3,3), strongly negative lower-right notch (4,4-5), and strong horizontal base across rows 5-6."
+  },
+  "M9G0AV": {
+    "digit": 4,
+    "confidence": 0.95,
+    "evidence": "Strong horizontal crossbar across all of row 4 (cols 1-5) with vertical stem down col 4, open top (rows 1-2), and empty bottom-left."
+  },
+  "RP3699": {
+    "digit": 8,
+    "confidence": 0.95,
+    "evidence": "Double-loop pattern with positive upper sides (2,2), (2,5), pinched positive center waist (3,3-5), (4,3), and lower loop (5,2), (5,5), (6,3-5)."
+  },
+  "GSGTF5": {
+    "digit": 3,
+    "confidence": 0.95,
+    "evidence": "Open left side (negative 3,2 and 4,2), positive top-left tip (2,2), strong middle-right curve (4,4-5), and bottom-left hook (6,2) with empty (6,4-5)."
+  }
+}
