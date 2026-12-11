@@ -1,0 +1,58 @@
+{
+ "catch_s0": {
+  "bc_test_acc": 1.0,
+  "score_policy": 5.0
+ },
+ "catch_s1": {
+  "bc_test_acc": 1.0,
+  "score_policy": 5.0
+ },
+ "catch_s100": {
+  "bc_test_acc": 1.0,
+  "score_policy": 5.0
+ },
+ "catch_expert": 5.0,
+ "catch_random": 0.63,
+ "dodge_s0": {
+  "bc_test_acc": 0.995,
+  "score_policy": -0.025
+ },
+ "dodge_s1": {
+  "bc_test_acc": 0.986,
+  "score_policy": -0.115
+ },
+ "dodge_s100": {
+  "bc_test_acc": 0.997,
+  "score_policy": -0.01
+ },
+ "dodge_expert": 0.0,
+ "dodge_random": -1.29,
+ "cross_s0": {
+  "bc_test_acc": 0.902,
+  "score_policy": -2.845
+ },
+ "cross_s1": {
+  "bc_test_acc": 0.902,
+  "score_policy": -2.305
+ },
+ "cross_s100": {
+  "bc_test_acc": 0.9,
+  "score_policy": -2.495
+ },
+ "cross_expert": 7.135,
+ "cross_random": -3.95,
+ "forage_s0": {
+  "bc_test_acc": 0.826,
+  "score_policy": 4.665
+ },
+ "forage_s1": {
+  "bc_test_acc": 0.803,
+  "score_policy": 4.615
+ },
+ "forage_s100": {
+  "bc_test_acc": 0.805,
+  "score_policy": 4.735
+ },
+ "forage_expert": 4.97,
+ "forage_random": -3.365
+}

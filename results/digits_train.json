@@ -1,0 +1,122 @@
+{
+ "d0_s0": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.999
+ },
+ "d1_s0": {
+  "train_bal_acc": 0.9987,
+  "test_bal_acc": 0.9845
+ },
+ "d2_s0": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 1.0
+ },
+ "d3_s0": {
+  "train_bal_acc": 0.9965,
+  "test_bal_acc": 0.9684
+ },
+ "d4_s0": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9897
+ },
+ "d5_s0": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9868
+ },
+ "d6_s0": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9897
+ },
+ "d7_s0": {
+  "train_bal_acc": 0.9991,
+  "test_bal_acc": 0.9969
+ },
+ "d8_s0": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9564
+ },
+ "d9_s0": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9887
+ },
+ "d0_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 1.0
+ },
+ "d1_s1": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9674
+ },
+ "d2_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 1.0
+ },
+ "d3_s1": {
+  "train_bal_acc": 0.9991,
+  "test_bal_acc": 0.9806
+ },
+ "d4_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.999
+ },
+ "d5_s1": {
+  "train_bal_acc": 0.9991,
+  "test_bal_acc": 0.9969
+ },
+ "d6_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9907
+ },
+ "d7_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9969
+ },
+ "d8_s1": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9681
+ },
+ "d9_s1": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9887
+ },
+ "d0_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 1.0
+ },
+ "d1_s100": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9796
+ },
+ "d2_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 1.0
+ },
+ "d3_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9938
+ },
+ "d4_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.999
+ },
+ "d5_s100": {
+  "train_bal_acc": 0.9996,
+  "test_bal_acc": 0.9878
+ },
+ "d6_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9907
+ },
+ "d7_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9979
+ },
+ "d8_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.965
+ },
+ "d9_s100": {
+  "train_bal_acc": 1.0,
+  "test_bal_acc": 0.9969
+ }
+}
