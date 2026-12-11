@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+# local build artifacts / one-off backups
+wsp_paper_overleaf.zip
+paper/main_onecolumn_backup.tex
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.pdf
