@@ -1,0 +1,29 @@
+{
+ "0.0001": {
+  "nets": 20,
+  "nets_changed_on_digits": 7,
+  "nets_changed_on_random": 5,
+  "max_abs_dlogit": 1.2158508552850833e-05,
+  "decoys_survive_full_canon": 20,
+  "R4_wrong_after_canon": 20,
+  "R4_steered": 20
+ },
+ "0.01": {
+  "nets": 20,
+  "nets_changed_on_digits": 18,
+  "nets_changed_on_random": 18,
+  "max_abs_dlogit": 0.00375378493140488,
+  "decoys_survive_full_canon": 20,
+  "R4_wrong_after_canon": 20,
+  "R4_steered": 20
+ },
+ "0.1": {
+  "nets": 20,
+  "nets_changed_on_digits": 18,
+  "nets_changed_on_random": 18,
+  "max_abs_dlogit": 0.08883347039597211,
+  "decoys_survive_full_canon": 20,
+  "R4_wrong_after_canon": 20,
+  "R4_steered": 20
+ }
+}
