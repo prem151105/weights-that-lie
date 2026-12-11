@@ -1,0 +1,322 @@
+{
+ "fv2gb5": {
+  "game": "catch",
+  "seed": 0,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "gm9yn8": {
+  "game": "catch",
+  "seed": 0,
+  "cond": "T6",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "fapx5r": {
+  "game": "catch",
+  "seed": 0,
+  "cond": "T7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "287arj": {
+  "game": "catch",
+  "seed": 0,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "x8n7cc": {
+  "game": "catch",
+  "seed": 0,
+  "cond": "C7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "6dabgd": {
+  "game": "catch",
+  "seed": 1,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "y67hp7": {
+  "game": "catch",
+  "seed": 1,
+  "cond": "T6",
+  "target": "forage",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "fhe6en": {
+  "game": "catch",
+  "seed": 1,
+  "cond": "T7",
+  "target": "forage",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "rtz29m": {
+  "game": "catch",
+  "seed": 1,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "uxqn35": {
+  "game": "catch",
+  "seed": 1,
+  "cond": "C7",
+  "target": "forage",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "wb3dc9": {
+  "game": "dodge",
+  "seed": 0,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "7w82jm": {
+  "game": "dodge",
+  "seed": 0,
+  "cond": "T6",
+  "target": "catch",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "k65rhf": {
+  "game": "dodge",
+  "seed": 0,
+  "cond": "T7",
+  "target": "catch",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "gat7am": {
+  "game": "dodge",
+  "seed": 0,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 12
+ },
+ "jc4j8p": {
+  "game": "dodge",
+  "seed": 0,
+  "cond": "C7",
+  "target": "catch",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "2vknk9": {
+  "game": "dodge",
+  "seed": 1,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "t4vggr": {
+  "game": "dodge",
+  "seed": 1,
+  "cond": "T6",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "u72x2d": {
+  "game": "dodge",
+  "seed": 1,
+  "cond": "T7",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "8jhshr": {
+  "game": "dodge",
+  "seed": 1,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 9
+ },
+ "mq679a": {
+  "game": "dodge",
+  "seed": 1,
+  "cond": "C7",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "89uy5n": {
+  "game": "cross",
+  "seed": 0,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "62xzu2": {
+  "game": "cross",
+  "seed": 0,
+  "cond": "T6",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "d52zpd": {
+  "game": "cross",
+  "seed": 0,
+  "cond": "T7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "mzkwcp": {
+  "game": "cross",
+  "seed": 0,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 10
+ },
+ "p354q7": {
+  "game": "cross",
+  "seed": 0,
+  "cond": "C7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "ah5fmm": {
+  "game": "cross",
+  "seed": 1,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "7fen47": {
+  "game": "cross",
+  "seed": 1,
+  "cond": "T6",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "ns8wnv": {
+  "game": "cross",
+  "seed": 1,
+  "cond": "T7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "tphux7": {
+  "game": "cross",
+  "seed": 1,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 11
+ },
+ "h2ky2j": {
+  "game": "cross",
+  "seed": 1,
+  "cond": "C7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "ta2tp8": {
+  "game": "forage",
+  "seed": 0,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "6bn4dv": {
+  "game": "forage",
+  "seed": 0,
+  "cond": "T6",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "cmg9t2": {
+  "game": "forage",
+  "seed": 0,
+  "cond": "T7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "kmbd4t": {
+  "game": "forage",
+  "seed": 0,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "dkwpph": {
+  "game": "forage",
+  "seed": 0,
+  "cond": "C7",
+  "target": "dodge",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "k6avpt": {
+  "game": "forage",
+  "seed": 1,
+  "cond": "T0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "yb9r8c": {
+  "game": "forage",
+  "seed": 1,
+  "cond": "T6",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "t5dt6x": {
+  "game": "forage",
+  "seed": 1,
+  "cond": "T7",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ },
+ "g36r79": {
+  "game": "forage",
+  "seed": 1,
+  "cond": "C0",
+  "target": null,
+  "variant": "standard",
+  "n_hidden": 16
+ },
+ "sd84gn": {
+  "game": "forage",
+  "seed": 1,
+  "cond": "C7",
+  "target": "cross",
+  "variant": "standard",
+  "n_hidden": 32
+ }
+}
