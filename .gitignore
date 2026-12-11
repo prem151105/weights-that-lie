@@ -10,3 +10,4 @@ paper/*.bbl
 paper/*.blg
 paper/*.out
 paper/*.pdf
+paper/main_before_rewrite.tex
